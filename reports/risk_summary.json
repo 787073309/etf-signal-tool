@@ -1,0 +1,265 @@
+[
+  {
+    "name": "道琼斯",
+    "kind": "美股指数",
+    "source": "新浪美股日线",
+    "range": [
+      "2004-01-02",
+      "2026-10-22"
+    ],
+    "bars": null,
+    "current_dd": -0.027252327176594537,
+    "stat": {
+      "count": 3,
+      "deepest_dd": -0.5377855813076748,
+      "deepest_peak": "2007-10-09",
+      "deepest_trough": "2009-03-09",
+      "deepest_recover": "2013-03-05",
+      "deepest_days": 1974,
+      "avg_dd": -0.3760184503714796,
+      "rec_count": 3,
+      "avg_recover": 986.6666666666666,
+      "max_recover": 1974,
+      "longest_item": {
+        "peak_date": "2007-10-09",
+        "peak": 14164.53,
+        "trough_date": "2009-03-09",
+        "trough": 6547.05,
+        "dd": -0.5377855813076748,
+        "recover_date": "2013-03-05",
+        "down_bars": 355,
+        "total_bars": 1360
+      },
+      "pending": 0
+    },
+    "threshold": 0.2,
+    "note": ""
+  },
+  {
+    "name": "纳斯达克综合",
+    "kind": "美股指数",
+    "source": "新浪美股日线",
+    "range": [
+      "2004-01-02",
+      "2026-10-22"
+    ],
+    "bars": null,
+    "current_dd": -0.057642829891097036,
+    "stat": {
+      "count": 5,
+      "deepest_dd": -0.5562830521279274,
+      "deepest_peak": "2007-10-31",
+      "deepest_trough": "2009-03-09",
+      "deepest_recover": "2011-04-27",
+      "deepest_days": 1274,
+      "avg_dd": -0.3401865471774852,
+      "rec_count": 5,
+      "avg_recover": 529.2,
+      "max_recover": 1274,
+      "longest_item": {
+        "peak_date": "2007-10-31",
+        "peak": 2859.12,
+        "trough_date": "2009-03-09",
+        "trough": 1268.64,
+        "dd": -0.5562830521279274,
+        "recover_date": "2011-04-27",
+        "down_bars": 339,
+        "total_bars": 878
+      },
+      "pending": 0
+    },
+    "threshold": 0.2,
+    "note": ""
+  },
+  {
+    "name": "标普500",
+    "kind": "美股指数",
+    "source": "新浪美股日线",
+    "range": [
+      "2004-01-02",
+      "2026-10-22"
+    ],
+    "bars": null,
+    "current_dd": -0.019887631683619067,
+    "stat": {
+      "count": 3,
+      "deepest_dd": -0.5677538894035716,
+      "deepest_peak": "2007-10-09",
+      "deepest_trough": "2009-03-09",
+      "deepest_recover": "2013-03-28",
+      "deepest_days": 1997,
+      "avg_dd": -0.3870848142788213,
+      "rec_count": 3,
+      "avg_recover": 974.6666666666666,
+      "max_recover": 1997,
+      "longest_item": {
+        "peak_date": "2007-10-09",
+        "peak": 1565.15,
+        "trough_date": "2009-03-09",
+        "trough": 676.53,
+        "dd": -0.5677538894035716,
+        "recover_date": "2013-03-28",
+        "down_bars": 355,
+        "total_bars": 1378
+      },
+      "pending": 0
+    },
+    "threshold": 0.2,
+    "note": ""
+  },
+  {
+    "name": "黄金（现货 XAU）",
+    "kind": "贵金属",
+    "source": "新浪外盘期货日线",
+    "range": [
+      "2006-10-23",
+      "2026-10-23"
+    ],
+    "bars": 5186,
+    "current_dd": -0.25640831492712624,
+    "stat": {
+      "count": 4,
+      "deepest_dd": -0.4465182378019896,
+      "deepest_peak": "2011-09-05",
+      "deepest_trough": "2015-12-17",
+      "deepest_recover": "2020-07-24",
+      "deepest_days": 3245,
+      "avg_dd": -0.3039220416876601,
+      "rec_count": 3,
+      "avg_recover": 1674.0,
+      "max_recover": 3245,
+      "longest_item": {
+        "peak_date": "2011-09-05",
+        "peak": 1899.9,
+        "trough_date": "2015-12-17",
+        "trough": 1051.56,
+        "dd": -0.4465182378019896,
+        "recover_date": "2020-07-24",
+        "total_days": 3245
+      },
+      "pending": 1
+    },
+    "threshold": 0.2,
+    "note": "21 年数据，覆盖 2008 与 2011-2015 大熊市"
+  },
+  {
+    "name": "黄金ETF 518880",
+    "kind": "贵金属ETF",
+    "source": "腾讯前复权周线",
+    "range": [
+      "2014-04-30",
+      "2026-10-23"
+    ],
+    "bars": null,
+    "current_dd": -0.2552457080570443,
+    "stat": {
+      "count": 3,
+      "deepest_dd": -0.2552457080570443,
+      "deepest_peak": "2026-01-30",
+      "deepest_trough": "2026-10-23",
+      "deepest_recover": null,
+      "deepest_days": 266,
+      "avg_dd": -0.21599693175201407,
+      "rec_count": 2,
+      "avg_recover": 833.0,
+      "max_recover": 1001,
+      "longest_item": {
+        "peak_date": "2020-08-07",
+        "peak": 4.378,
+        "trough_date": "2021-03-05",
+        "trough": 3.482,
+        "dd": -0.20465966194609408,
+        "recover_date": "2023-05-05",
+        "down_bars": 30,
+        "total_bars": 140
+      },
+      "pending": 1
+    },
+    "threshold": 0.15,
+    "note": "仅 12 年（2014 上市），缺 2008"
+  },
+  {
+    "name": "红利低波ETF 512890",
+    "kind": "红利ETF",
+    "source": "腾讯前复权周线",
+    "range": [
+      "2019-01-18",
+      "2026-10-23"
+    ],
+    "bars": null,
+    "current_dd": -0.027530364372469696,
+    "stat": null,
+    "threshold": 0.15,
+    "note": "仅 7 年（2019 上市），缺 2008/2015"
+  },
+  {
+    "name": "红利（全收益近似）",
+    "kind": "红利指数",
+    "source": "上证红利 + 4.9%/年分红重构",
+    "range": [
+      "2005-01-04",
+      "2026-10-23"
+    ],
+    "bars": 5294,
+    "current_dd": null,
+    "stat": {
+      "count": 6,
+      "deepest_dd": -0.7301045958980142,
+      "deepest_peak": "2007-10-15",
+      "deepest_trough": "2008-11-04",
+      "deepest_recover": "2015-05-22",
+      "deepest_days": 2776,
+      "avg_dd": -0.33151719468599333,
+      "rec_count": 6,
+      "avg_recover": 1062.5,
+      "max_recover": 2776,
+      "longest_item": {
+        "peak_date": "2007-10-15",
+        "peak": 5951.5339850996515,
+        "trough_date": "2008-11-04",
+        "trough": 1606.2916699351722,
+        "dd": -0.7301045958980142,
+        "recover_date": "2015-05-22",
+        "total_days": 2776
+      },
+      "pending": 0
+    },
+    "threshold": 0.15,
+    "note": "含分红再投资，覆盖 2008/2015"
+  },
+  {
+    "name": "红利（价格指数）",
+    "kind": "红利指数",
+    "source": "上证红利 000015",
+    "range": [
+      "2005-01-04",
+      "2026-10-23"
+    ],
+    "bars": 5294,
+    "current_dd": null,
+    "stat": {
+      "count": 3,
+      "deepest_dd": -0.7434099938288852,
+      "deepest_peak": "2007-10-15",
+      "deepest_trough": "2008-11-04",
+      "deepest_recover": null,
+      "deepest_days": 6948,
+      "avg_dd": -0.39971603733327027,
+      "rec_count": 2,
+      "avg_recover": 251.5,
+      "max_recover": 440,
+      "longest_item": {
+        "peak_date": "2005-02-22",
+        "peak": 1054.066,
+        "trough_date": "2005-06-03",
+        "trough": 797.74,
+        "dd": -0.24317832090210667,
+        "recover_date": "2006-05-08",
+        "total_days": 440
+      },
+      "pending": 1
+    },
+    "threshold": 0.15,
+    "note": "不含分红，仅作口径对照，不代表真实持有体验"
+  }
+]

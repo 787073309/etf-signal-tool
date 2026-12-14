@@ -1,0 +1,372 @@
+{
+  "纳指100": {
+    "symbol": "sh513100",
+    "name": "纳斯达克100ETF",
+    "current_drawdown": -0.06588824020016681,
+    "day_range": [
+      "2023-07-04",
+      "2026-10-23"
+    ],
+    "week_range": [
+      "2014-04-30",
+      "2026-10-23"
+    ],
+    "big_drawdowns": [
+      {
+        "peak_date": "2015-12-31",
+        "peak": 0.323,
+        "trough_date": "2016-02-19",
+        "trough": 0.289,
+        "dd": -0.10526315789473695,
+        "recover_date": "2016-07-15",
+        "bars": 21,
+        "total_bars": 27
+      },
+      {
+        "peak_date": "2018-09-28",
+        "peak": 0.551,
+        "trough_date": "2019-01-04",
+        "trough": 0.445,
+        "dd": -0.19237749546279492,
+        "recover_date": "2019-04-26",
+        "bars": 15,
+        "total_bars": 28
+      },
+      {
+        "peak_date": "2020-02-14",
+        "peak": 0.802,
+        "trough_date": "2020-04-03",
+        "trough": 0.615,
+        "dd": -0.23316708229426442,
+        "recover_date": "2020-08-14",
+        "bars": 19,
+        "total_bars": 26
+      },
+      {
+        "peak_date": "2020-09-04",
+        "peak": 0.969,
+        "trough_date": "2021-03-05",
+        "trough": 0.836,
+        "dd": -0.13725490196078427,
+        "recover_date": "2021-07-09",
+        "bars": 18,
+        "total_bars": 44
+      },
+      {
+        "peak_date": "2021-11-19",
+        "peak": 1.087,
+        "trough_date": "2022-06-17",
+        "trough": 0.791,
+        "dd": -0.2723091076356945,
+        "recover_date": "2023-06-16",
+        "bars": 50,
+        "total_bars": 79
+      },
+      {
+        "peak_date": "2024-07-05",
+        "peak": 1.529,
+        "trough_date": "2024-08-09",
+        "trough": 1.35,
+        "dd": -0.1170699803793328,
+        "recover_date": "2024-11-29",
+        "bars": 16,
+        "total_bars": 21
+      },
+      {
+        "peak_date": "2024-12-27",
+        "peak": 1.662,
+        "trough_date": "2025-04-18",
+        "trough": 1.381,
+        "dd": -0.16907340553549932,
+        "recover_date": "2025-07-18",
+        "bars": 13,
+        "total_bars": 29
+      },
+      {
+        "peak_date": "2025-10-31",
+        "peak": 1.982,
+        "trough_date": "2026-03-27",
+        "trough": 1.708,
+        "dd": -0.13824419778002017,
+        "recover_date": "2026-05-08",
+        "bars": 6,
+        "total_bars": 26
+      }
+    ],
+    "avg_dd": -0.1705949161178909,
+    "median_dd": -0.15365880165775975,
+    "deepest_dd": -0.2723091076356945,
+    "recover_weeks_mean": 15.25,
+    "recover_weeks_median": 14.5
+  },
+  "标普500": {
+    "symbol": "sh513500",
+    "name": "标普500ETF",
+    "current_drawdown": -0.06047516198704106,
+    "day_range": [
+      "2023-07-04",
+      "2026-10-23"
+    ],
+    "week_range": [
+      "2014-04-30",
+      "2026-10-23"
+    ],
+    "big_drawdowns": [
+      {
+        "peak_date": "2018-01-26",
+        "peak": 1.0159493029150821,
+        "trough_date": "2018-02-09",
+        "trough": 0.9133891001267426,
+        "dd": -0.1009501187648455,
+        "recover_date": "2018-07-06",
+        "bars": 21,
+        "total_bars": 23
+      },
+      {
+        "peak_date": "2018-09-21",
+        "peak": 1.1257490494296576,
+        "trough_date": "2019-01-04",
+        "trough": 0.9471736375158427,
+        "dd": -0.15862808145766338,
+        "recover_date": "2019-06-21",
+        "bars": 23,
+        "total_bars": 37
+      },
+      {
+        "peak_date": "2020-02-14",
+        "peak": 1.3562078580481622,
+        "trough_date": "2020-04-03",
+        "trough": 1.0412877059569072,
+        "dd": -0.23220640569395035,
+        "recover_date": "2020-08-28",
+        "bars": 21,
+        "total_bars": 28
+      },
+      {
+        "peak_date": "2020-09-04",
+        "peak": 1.3984385297845372,
+        "trough_date": "2020-10-30",
+        "trough": 1.235548795944233,
+        "dd": -0.11647972389991368,
+        "recover_date": "2021-01-08",
+        "bars": 10,
+        "total_bars": 18
+      },
+      {
+        "peak_date": "2021-12-31",
+        "peak": 1.7374904942965776,
+        "trough_date": "2022-06-17",
+        "trough": 1.4105044359949301,
+        "dd": -0.18819444444444444,
+        "recover_date": "2023-06-09",
+        "bars": 49,
+        "total_bars": 72
+      },
+      {
+        "peak_date": "2024-12-13",
+        "peak": 2.707589353612167,
+        "trough_date": "2025-04-18",
+        "trough": 2.2068542458808613,
+        "dd": -0.18493761140819975,
+        "recover_date": "2025-09-19",
+        "bars": 22,
+        "total_bars": 40
+      },
+      {
+        "peak_date": "2025-11-28",
+        "peak": 2.9718326996197715,
+        "trough_date": "2026-04-03",
+        "trough": 2.661738910012674,
+        "dd": -0.10434429557450264,
+        "recover_date": "2026-05-08",
+        "bars": 5,
+        "total_bars": 22
+      }
+    ],
+    "avg_dd": -0.15510581160621711,
+    "median_dd": -0.15862808145766338,
+    "deepest_dd": -0.23220640569395035,
+    "recover_weeks_mean": 12.714285714285714,
+    "recover_weeks_median": 14
+  },
+  "道琼斯": {
+    "symbol": "sh513400",
+    "name": "道琼斯ETF",
+    "current_drawdown": -0.032305433186490484,
+    "day_range": [
+      "2024-02-02",
+      "2026-10-23"
+    ],
+    "week_range": [
+      "2024-02-02",
+      "2026-10-23"
+    ],
+    "big_drawdowns": [
+      {
+        "peak_date": "2024-12-13",
+        "peak": 1.203,
+        "trough_date": "2025-04-18",
+        "trough": 1.037,
+        "dd": -0.1379883624272653,
+        "recover_date": "2025-10-24",
+        "bars": 27,
+        "total_bars": 45
+      },
+      {
+        "peak_date": "2026-02-13",
+        "peak": 1.315,
+        "trough_date": "2026-03-20",
+        "trough": 1.166,
+        "dd": -0.11330798479087456,
+        "recover_date": "2026-07-03",
+        "bars": 15,
+        "total_bars": 19
+      }
+    ],
+    "avg_dd": -0.12564817360906994,
+    "median_dd": -0.12564817360906994,
+    "deepest_dd": -0.1379883624272653,
+    "recover_weeks_mean": 11.0,
+    "recover_weeks_median": 11.0
+  },
+  "黄金": {
+    "symbol": "sh518880",
+    "name": "黄金ETF",
+    "current_drawdown": -0.2551548732854938,
+    "day_range": [
+      "2023-07-04",
+      "2026-10-23"
+    ],
+    "week_range": [
+      "2014-04-30",
+      "2026-10-23"
+    ],
+    "big_drawdowns": [
+      {
+        "peak_date": "2014-07-11",
+        "peak": 2.669,
+        "trough_date": "2015-07-31",
+        "trough": 2.167,
+        "dd": -0.18808542525290384,
+        "recover_date": "2016-05-06",
+        "bars": 39,
+        "total_bars": 94
+      },
+      {
+        "peak_date": "2016-08-05",
+        "peak": 2.918,
+        "trough_date": "2016-12-23",
+        "trough": 2.583,
+        "dd": -0.11480466072652495,
+        "recover_date": "2019-06-06",
+        "bars": 125,
+        "total_bars": 144
+      },
+      {
+        "peak_date": "2020-08-07",
+        "peak": 4.378,
+        "trough_date": "2021-03-05",
+        "trough": 3.482,
+        "dd": -0.20465966194609408,
+        "recover_date": "2023-05-05",
+        "bars": 110,
+        "total_bars": 140
+      },
+      {
+        "peak_date": "2026-01-30",
+        "peak": 11.009,
+        "trough_date": "2026-10-23",
+        "trough": 8.199,
+        "dd": -0.2552457080570443,
+        "recover_date": null,
+        "bars": null,
+        "total_bars": 37
+      }
+    ],
+    "avg_dd": -0.1906988639956418,
+    "median_dd": -0.19637254359949896,
+    "deepest_dd": -0.2552457080570443,
+    "recover_weeks_mean": 34.666666666666664,
+    "recover_weeks_median": 30
+  },
+  "红利低波": {
+    "symbol": "sh512890",
+    "name": "红利低波ETF",
+    "current_drawdown": -0.028340080971660075,
+    "day_range": [
+      "2023-07-04",
+      "2026-10-23"
+    ],
+    "week_range": [
+      "2019-01-18",
+      "2026-10-23"
+    ],
+    "big_drawdowns": [
+      {
+        "peak_date": "2019-04-04",
+        "peak": 0.612,
+        "trough_date": "2019-05-24",
+        "trough": 0.543,
+        "dd": -0.11274509803921562,
+        "recover_date": "2020-01-03",
+        "bars": 32,
+        "total_bars": 39
+      },
+      {
+        "peak_date": "2020-01-03",
+        "peak": 0.612,
+        "trough_date": "2020-03-20",
+        "trough": 0.533,
+        "dd": -0.12908496732026142,
+        "recover_date": "2020-07-03",
+        "bars": 15,
+        "total_bars": 25
+      },
+      {
+        "peak_date": "2021-09-10",
+        "peak": 0.865,
+        "trough_date": "2021-11-05",
+        "trough": 0.742,
+        "dd": -0.1421965317919075,
+        "recover_date": "2022-04-08",
+        "bars": 21,
+        "total_bars": 29
+      },
+      {
+        "peak_date": "2022-09-09",
+        "peak": 0.894,
+        "trough_date": "2022-10-28",
+        "trough": 0.792,
+        "dd": -0.11409395973154357,
+        "recover_date": "2023-03-03",
+        "bars": 17,
+        "total_bars": 23
+      },
+      {
+        "peak_date": "2024-05-31",
+        "peak": 1.085,
+        "trough_date": "2024-09-13",
+        "trough": 0.946,
+        "dd": -0.128110599078341,
+        "recover_date": "2024-09-30",
+        "bars": 3,
+        "total_bars": 18
+      },
+      {
+        "peak_date": "2025-11-14",
+        "peak": 1.235,
+        "trough_date": "2026-06-26",
+        "trough": 1.081,
+        "dd": -0.12469635627530373,
+        "recover_date": null,
+        "bars": null,
+        "total_bars": 48
+      }
+    ],
+    "avg_dd": -0.12515458537276214,
+    "median_dd": -0.12640347767682236,
+    "deepest_dd": -0.1421965317919075,
+    "recover_weeks_mean": 9.2,
+    "recover_weeks_median": 8
+  }
+}

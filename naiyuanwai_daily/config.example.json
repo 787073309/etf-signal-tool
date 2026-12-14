@@ -1,0 +1,48 @@
+{
+  "biz": "MzkyMzMxODkwOQ==",
+  "comment": "biz 为微信公众号ID,首次运行 python naiyuanwai_daily.py --setup-biz 可自动获取;留空则仅用转载源",
+  "schedule": {
+    "start": "09:00",
+    "end": "23:00",
+    "interval_min": 30,
+    "comment": "计划任务每天09:00-23:00每30分钟跑一轮,发现新文章即发送后退出"
+  },
+  "channels": {
+    "serverchan": {
+      "enabled": false,
+      "key": "",
+      "comment": "Server酱微信推送: sct.ftqq.com 微信扫码登录后获取 SendKey, 填入 channels.serverchan.key"
+    },
+    "pushplus": {
+      "enabled": false,
+      "token": "",
+      "comment": "PushPlus微信推送: pushplus.plus 微信扫码登录后获取 token"
+    },
+    "wecom": {
+      "enabled": false,
+      "webhook": "",
+      "comment": "企业微信群机器人 Webhook 地址"
+    },
+    "aliyun_sms": {
+      "enabled": false,
+      "access_key_id": "",
+      "access_key_secret": "",
+      "sign_name": "",
+      "template_code": "",
+      "phone": "",
+      "comment": "阿里云短信: 需实名认证+审核通过的签名和模板, 模板变量名为 content"
+    },
+    "tencent_sms": {
+      "enabled": false,
+      "secret_id": "",
+      "secret_key": "",
+      "sdk_app_id": "",
+      "sign_name": "",
+      "template_id": "",
+      "phone": "",
+      "comment": "腾讯云短信: 需审核通过的签名和模板(模板含1个变量)"
+    }
+  },
+  "wechat_id": "gh_22adf4eff4d4",
+  "account_name": "趋势交易的奶爸"
+}

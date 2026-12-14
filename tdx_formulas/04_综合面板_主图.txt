@@ -1,0 +1,61 @@
+{==================================================================}
+{  ETF 综合信号面板（主图）                                         }
+{  一次看全：牛熊 / 强弱 / 买点 / 卖点 / 缠论 / 背离                }
+{  适用：主图（叠加在K线上）                                        }
+{==================================================================}
+
+{--- 均线 ---}
+MA20:=MA(C,20);
+MA250:=MA(C,250);
+
+{--- 牛熊 ---}
+YSLOPE_V:=MA250/REF(MA250,20)-1;
+YFLAT_OK:=COUNT(MA250/REF(MA250,1)-1 >= -0.0002, 20)=20;
+BULL:=C>MA250 AND YFLAT_OK AND YSLOPE_V>=0.002;
+BEAR:=COUNT(C<MA250,3)=3;
+
+{--- 强弱 ---}
+STRONG:=BULL AND MA20>MA250 AND C>MA20;
+SLOPE20:=MA20/REF(MA20,1)-1;
+DOWN2:=SLOPE20<-0.0000000001 AND REF(SLOPE20,1)<-0.0000000001;
+WEAK:=COUNT(C<MA20,3)=3 AND DOWN2;
+
+{--- 买卖点（简化版：只用路径A，避免公式过长）---}
+BRK:=C>MA20 AND REF(C,1)<=REF(MA20,1) AND C>MA250;
+TOUCH:=L<=MA20*1.005 AND H>=MA20*0.995;
+STOOD:=REF(C,1)>REF(MA20,1);
+BARS_SINCE:=BARSLAST(BRK);
+IN_WINDOW:=BARS_SINCE>=1 AND BARS_SINCE<=20;
+FIRST_HIT:=IN_WINDOW AND STOOD AND TOUCH AND C>MA20 AND C/MA20-1<=0.02 AND SLOPE20>0;
+GOOD_BUY:=FIRST_HIT AND COUNT(FIRST_HIT, BARS_SINCE+1)=1;
+GOOD_SELL:=DOWN2 AND COUNT(SLOPE20>0,10)>=1 AND NOT REF(DOWN2,1);
+
+{--- MACD 背离（简化：只看金叉/死叉后的背离）---}
+DIF:=EMA(C,12)-EMA(C,26);
+DEA:=EMA(DIF,9);
+MACD:=2*(DIF-DEA);
+DIV_BOTTOM:=C<REF(C,20) AND DIF>REF(DIF,20) AND CROSS(DIF,DEA);
+DIV_TOP:=C>REF(C,20) AND DIF<REF(DIF,20) AND CROSS(DEA,DIF);
+
+{==================================================================}
+{  主图绘制：用颜色和文字标记，一眼看清                            }
+{==================================================================}
+
+{年线：红色粗线；20日线：白色}
+MA250_L:MA(C,250), COLORRED, LINETHICK2;
+MA20_L:MA(C,20), COLORWHITE, LINETHICK1;
+
+{牛市背景淡黄，熊市背景淡绿}
+STICKLINE(BULL, L, L*0.99, 8, 0), COLORYELLOW;
+STICKLINE(BEAR, H, H*1.01, 8, 0), COLORGREEN;
+
+{买点红箭头，卖点绿箭头}
+DRAWICON(GOOD_BUY, L*0.98, 1);
+DRAWICON(GOOD_SELL, H*1.02, 2);
+
+{背离文字}
+DRAWTEXT(DIV_BOTTOM, L*0.97, '底背'), COLORRED;
+DRAWTEXT(DIV_TOP, H*1.03, '顶背'), COLORGREEN;
+
+{状态文字（右上角）}
+DRAWTEXT_FIX(1, 0.01, 0.01, 0, STRCAT('状态: ', IF(BULL,'牛市',IF(BEAR,'熊市',IF(STRONG,'强势',IF(WEAK,'弱势','中性')))))), COLORWHITE;

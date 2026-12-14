@@ -1,0 +1,72 @@
+{==================================================================}
+{  缠论买卖点（B1/B2/B3 买点，S1/S2 卖点）                          }
+{  对应 etf_tool/signals/chan.py（规则近似，非缠师原典完整复原）    }
+{  适用：副图（信号）                                              }
+{==================================================================}
+
+{--- 男上位/女上位 ---}
+MA5:=MA(C,5);
+MA10:=MA(C,10);
+MA250:=MA(C,250);
+FEMALE:=MA5>MA10;              {女上位=多头}
+MALE:=MA5<=MA10;               {男上位=空头}
+
+{--- 量能 ---}
+VOL20:=MA(V,20);
+EXPAND:=V>=1.5*VOL20;          {放量1.5倍}
+SHRINK:=V<=0.8*REF(V,1);       {缩量}
+HUGE:=V>=3.0*VOL20;            {巨量3倍}
+
+{--- 中枢代理：近60日三段各取[低,高]，求交集 ---}
+{段1=60~41根前，段2=40~21根前，段3=20~1根前}
+Z1:=MAX(LLV(L,20), LLV(REF(L,20),20));
+Z2:=MAX(Z1, LLV(REF(L,40),20));
+ZD:=Z2;                         {下轨=三段最低价的最大值}
+G1:=MIN(HHV(H,20), HHV(REF(H,20),20));
+Z2G:=MIN(G1, HHV(REF(H,40),20));
+ZG:=Z2G;                        {上轨=三段最高价的最小值}
+CENTER_OK:=ZD<ZG AND (ZG-ZD)/ZD<=0.20;
+
+{--- B1 第一买点（次新股放量突破历史高点）---}
+B1_PEAK:=HHV(H,60);
+B1:=EXPAND AND C>B1_PEAK AND REF(C,1)<=B1_PEAK AND C>MA250;
+
+{--- B2 第二买点（长期下跌后放量突破年线，缩量回踩不破）---}
+DOWN_TREND:=C/REF(C,120)-1<=-0.15;
+BRK_YEAR:=C>MA250 AND REF(C,1)<=REF(MA250,1) AND EXPAND;
+B2_BASE:=COUNT(BRK_YEAR,30)>=1;
+B2:=B2_BASE AND L<=MA250*1.02 AND L>=MA250*0.98 AND C>=MA250 AND C>O AND SHRINK;
+
+{--- B3 第三买点（中枢突破回踩 / 空头陷阱）---}
+CENTER_BRK:=EXPAND AND C>ZG;
+B3_RETEST:=COUNT(CENTER_BRK,60)>=1 AND L<=ZG*1.02 AND C>O AND FEMALE AND SHRINK;
+B3_TRAP:=L<ZD AND C>ZD AND C>O AND MALE;
+B3:=CENTER_OK AND (B3_RETEST OR B3_TRAP);
+
+{--- S1 第一卖点（缓慢推升后加速冲顶）---}
+SLOW_UP:=C/REF(C,40)-1>=0.05 AND C/REF(C,40)-1<=0.25;
+ACCEL:=C/REF(C,5)-1>=0.10;
+BODY3:=C/O-1>=0.025 AND REF(C,1)/REF(O,1)-1>=0.025 AND REF(C,2)/REF(O,2)-1>=0.025;
+S1:=SLOW_UP AND ACCEL AND BODY3;
+
+{--- S2 第二卖点（第二波创新高但背驰/巨量）---}
+DIF_C:=EMA(C,12)-EMA(C,26);
+DEA_C:=EMA(DIF_C,9);
+HIST_C:=2*(DIF_C-DEA_C);
+HIST_SHRINK:=HIST_C>0 AND HIST_C<REF(HIST_C,1);   {红柱缩短=动能减弱}
+WAVE1:=C/REF(C,60)-1>=0.20;
+S2:=WAVE1 AND C>=HHV(H,60) AND (HUGE OR HIST_SHRINK);
+
+{==================================================================}
+{  绘制                                                             }
+{==================================================================}
+DRAWTEXT(B1, L*0.97, 'B1'), COLORYELLOW;
+DRAWTEXT(B2, L*0.97, 'B2'), COLORYELLOW;
+DRAWTEXT(B3, L*0.97, 'B3'), COLORRED;
+DRAWTEXT(S1, H*1.03, 'S1'), COLORGREEN;
+DRAWTEXT(S2, H*1.03, 'S2'), COLORCYAN;
+
+BUY_ANY:=B1 OR B2 OR B3;
+SELL_ANY:=S1 OR S2;
+DRAWICON(BUY_ANY, L*0.985, 1);
+DRAWICON(SELL_ANY, H*1.015, 2);

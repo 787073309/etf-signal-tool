@@ -1,0 +1,90 @@
+{==================================================================}
+{  奶员外 六类均线信号（牛市/熊市/强势/弱势/好买点/好卖点）        }
+{  对应 etf_tool/signals/trend.py                                  }
+{  适用：日线周期（通达信手机版：K线图 -> 指标 -> 主图/副图）      }
+{  说明：全部用前复权收盘价；参数与项目 config.TrendConfig 一致     }
+{==================================================================}
+
+{--- 参数（可在指标属性里改）---}
+M20:=20;
+M250:=250;
+YSLOPE:=20;        {年线斜率窗口：MA250 与 20 日前比较}
+YMIN:=0.002;       {年线最小上行斜率 0.2%}
+YFLAT:=0.0002;     {走平日容差 0.02%}
+PRESS:=3;          {被压制连续天数}
+CONFIRM:=2;        {拐点确认天数}
+
+{--- 均线 ---}
+MA20:=MA(C,M20);
+MA250:=MA(C,M250);
+
+{--- 20日线方向（含连续确认）---}
+SLOPE20:=MA20/REF(MA20,1)-1;
+UP20:=SLOPE20>0.0000000001;
+DOWN20:=SLOPE20<-0.0000000001;
+UP2:=UP20 AND REF(UP20,1);        {连续2日上行}
+DOWN2:=DOWN20 AND REF(DOWN20,1);  {连续2日下行}
+
+{--- 年线走平上翘 ---}
+YSLOPE_V:=MA250/REF(MA250,YSLOPE)-1;
+YFLAT_OK:=COUNT(MA250/REF(MA250,1)-1 >= -YFLAT, YSLOPE) = YSLOPE;
+YUPTREND:=YFLAT_OK AND YSLOPE_V>=YMIN;
+
+{--- 1. 牛市：收盘在年线上方 + 年线走平上翘 ---}
+BULL:=C>MA250 AND YUPTREND;
+
+{--- 2. 熊市：连续3日收盘在年线下方 ---}
+BEAR:=COUNT(C<MA250, PRESS)=PRESS;
+
+{--- 3. 股价强势：牛市 + MA20>MA250 + 收盘>MA20 ---}
+STRONG:=BULL AND MA20>MA250 AND C>MA20;
+
+{--- 4. 股价弱势：连续3日收盘<MA20 + MA20连续2日下行 ---}
+WEAK:=COUNT(C<MA20, PRESS)=PRESS AND DOWN2;
+
+{==================================================================}
+{  5. 好的买点（两条路径）                                          }
+{  路径A：牛市站上MA20后回踩贴线，且MA20上行                        }
+{  路径B：优质上涨后调整>45自然日，MA20重新抬头贴线                 }
+{==================================================================}
+{--- 路径A：突破登记（前日收盘<=MA20，今日收盘>MA20）---}
+BRK:=C>MA20 AND REF(C,1)<=REF(MA20,1) AND C>MA250;
+{突破后 1~20 根内回踩。项目要求：前一日收盘必须在MA20上方（已站稳）}
+TOUCH:=L<=MA20*1.005 AND H>=MA20*0.995;
+NEAR:=C/MA20-1<=0.02 AND C>MA20;
+STOOD:=REF(C,1)>REF(MA20,1);          {前日收盘站上MA20}
+BARS_SINCE:=BARSLAST(BRK);
+IN_WINDOW:=BARS_SINCE>=1 AND BARS_SINCE<=20;
+{核心：一次突破只发一次信号（触发后该突破作废）}
+FIRST_HIT:=IN_WINDOW AND STOOD AND TOUCH AND NEAR AND UP20 AND C>MA250;
+PATH_A:=FIRST_HIT AND COUNT(FIRST_HIT, BARS_SINCE+1)=1;
+
+{--- 路径B：优质上涨（20根涨>=10%，上涨日>=60%，回撤<=8%）---}
+GAIN20:=C/REF(C,20)-1>=0.10;
+UPDAYS:=COUNT(C>REF(C,1),20)>=12;          {60% 取整}
+DRAWDOWN20:=1-LLV(C,20)/HHV(C,20)<=0.08;
+QUALITY:=GAIN20 AND UPDAYS AND DRAWDOWN20;
+{峰后 45 个自然日 ≈ 32 个交易日（1自然日≈0.71交易日），用 32 保守近似}
+PEAK_BARS:=32;
+PEAK_OK:=COUNT(QUALITY, PEAK_BARS)>=1;
+PATH_B:=PEAK_OK AND UP2 AND C>MA20 AND C/MA20-1<=0.02 AND C>MA250;
+
+GOOD_BUY:=PATH_A OR PATH_B;
+
+{--- 6. 好的卖点：MA20 由上行首次转下行，连续2日确认 ---}
+GOOD_SELL:=DOWN2 AND COUNT(UP20,10)>=1 AND NOT REF(DOWN2,1);
+
+{==================================================================}
+{  绘制                                                             }
+{==================================================================}
+{主图：牛熊状态用颜色背景}
+STICKLINE(BULL, L*0.995, L*0.99, 3, 0), COLORYELLOW;
+STICKLINE(BEAR, H*1.005, H*1.01, 3, 0), COLORGREEN;
+
+{主图：买点画红箭头，卖点画绿箭头}
+DRAWICON(GOOD_BUY, L*0.985, 1);
+DRAWICON(GOOD_SELL, H*1.015, 2);
+
+{主图均线}
+MA20_L:MA(C,20), COLORWHITE, LINETHICK1;
+MA250_L:MA(C,250), COLORRED, LINETHICK2;

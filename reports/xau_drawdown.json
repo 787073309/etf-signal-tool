@@ -1,0 +1,1090 @@
+{
+  "range": [
+    "2006-10-23",
+    "2026-10-23"
+  ],
+  "bars": 5186,
+  "current_dd": -0.25640831492712624,
+  "drawdowns": [
+    {
+      "peak_date": "2006-11-02",
+      "peak": 627.4,
+      "trough_date": "2006-11-08",
+      "trough": 615.8,
+      "dd": -0.01848900223143135,
+      "recover_date": "2006-11-09",
+      "total_days": 7
+    },
+    {
+      "peak_date": "2006-11-09",
+      "peak": 633.41,
+      "trough_date": "2006-11-16",
+      "trough": 618.25,
+      "dd": -0.023933944838256394,
+      "recover_date": "2006-11-24",
+      "total_days": 15
+    },
+    {
+      "peak_date": "2006-11-27",
+      "peak": 640.6,
+      "trough_date": "2006-11-29",
+      "trough": 636.65,
+      "dd": -0.006166094286606416,
+      "recover_date": "2006-11-30",
+      "total_days": 3
+    },
+    {
+      "peak_date": "2006-11-30",
+      "peak": 648.0,
+      "trough_date": "2007-01-05",
+      "trough": 607.4,
+      "dd": -0.06265432098765433,
+      "recover_date": "2007-01-24",
+      "total_days": 55
+    },
+    {
+      "peak_date": "2007-01-24",
+      "peak": 648.8,
+      "trough_date": "2007-01-29",
+      "trough": 643.7,
+      "dd": -0.007860665844636072,
+      "recover_date": "2007-01-31",
+      "total_days": 7
+    },
+    {
+      "peak_date": "2007-02-01",
+      "peak": 657.2,
+      "trough_date": "2007-02-02",
+      "trough": 647.85,
+      "dd": -0.014227023737066413,
+      "recover_date": "2007-02-08",
+      "total_days": 7
+    },
+    {
+      "peak_date": "2007-02-09",
+      "peak": 666.85,
+      "trough_date": "2007-02-12",
+      "trough": 661.1,
+      "dd": -0.008622628777086305,
+      "recover_date": "2007-02-14",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2007-02-15",
+      "peak": 669.75,
+      "trough_date": "2007-02-16",
+      "trough": 669.05,
+      "dd": -0.0010451661067563123,
+      "recover_date": "2007-02-19",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2007-02-19",
+      "peak": 670.75,
+      "trough_date": "2007-02-20",
+      "trough": 657.25,
+      "dd": -0.02012672381662317,
+      "recover_date": "2007-02-21",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2007-02-21",
+      "peak": 678.85,
+      "trough_date": "2007-02-22",
+      "trough": 677.45,
+      "dd": -0.00206231126169254,
+      "recover_date": "2007-02-23",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2007-02-26",
+      "peak": 686.55,
+      "trough_date": "2007-03-05",
+      "trough": 636.6,
+      "dd": -0.07275507974655882,
+      "recover_date": "2007-04-16",
+      "total_days": 49
+    },
+    {
+      "peak_date": "2007-04-16",
+      "peak": 690.2,
+      "trough_date": "2007-04-19",
+      "trough": 682.95,
+      "dd": -0.010504201680672232,
+      "recover_date": "2007-04-20",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2007-04-20",
+      "peak": 691.95,
+      "trough_date": "2007-06-26",
+      "trough": 640.9,
+      "dd": -0.07377700700917711,
+      "recover_date": "2007-09-06",
+      "total_days": 139
+    },
+    {
+      "peak_date": "2007-09-11",
+      "peak": 712.5,
+      "trough_date": "2007-09-14",
+      "trough": 707.6,
+      "dd": -0.006877192982456148,
+      "recover_date": "2007-09-17",
+      "total_days": 6
+    },
+    {
+      "peak_date": "2007-09-18",
+      "peak": 723.5,
+      "trough_date": "2007-09-19",
+      "trough": 721.4,
+      "dd": -0.0029025570145128077,
+      "recover_date": "2007-09-20",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2007-09-20",
+      "peak": 733.26,
+      "trough_date": "2007-09-26",
+      "trough": 728.8,
+      "dd": -0.006082426424460663,
+      "recover_date": "2007-09-27",
+      "total_days": 7
+    },
+    {
+      "peak_date": "2007-10-01",
+      "peak": 747.2,
+      "trough_date": "2007-10-03",
+      "trough": 727.9,
+      "dd": -0.025829764453961568,
+      "recover_date": "2007-10-11",
+      "total_days": 10
+    },
+    {
+      "peak_date": "2007-10-16",
+      "peak": 760.5,
+      "trough_date": "2007-10-17",
+      "trough": 754.82,
+      "dd": -0.007468770545693504,
+      "recover_date": "2007-10-18",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2007-10-18",
+      "peak": 768.2,
+      "trough_date": "2007-10-22",
+      "trough": 754.2,
+      "dd": -0.01822442072376984,
+      "recover_date": "2007-10-25",
+      "total_days": 7
+    },
+    {
+      "peak_date": "2007-10-29",
+      "peak": 791.8,
+      "trough_date": "2007-10-30",
+      "trough": 782.1,
+      "dd": -0.012250568325334554,
+      "recover_date": "2007-10-31",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2007-10-31",
+      "peak": 796.59,
+      "trough_date": "2007-11-01",
+      "trough": 787.3,
+      "dd": -0.011662210170853338,
+      "recover_date": "2007-11-02",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2007-11-02",
+      "peak": 807.0,
+      "trough_date": "2007-11-05",
+      "trough": 806.5,
+      "dd": -0.0006195786864932051,
+      "recover_date": "2007-11-06",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2007-11-08",
+      "peak": 833.59,
+      "trough_date": "2007-11-19",
+      "trough": 781.75,
+      "dd": -0.062188845835482676,
+      "recover_date": "2007-12-28",
+      "total_days": 50
+    },
+    {
+      "peak_date": "2007-12-28",
+      "peak": 840.5,
+      "trough_date": "2008-01-01",
+      "trough": 833.7,
+      "dd": -0.00809042236763824,
+      "recover_date": "2008-01-02",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2008-01-03",
+      "peak": 864.93,
+      "trough_date": "2008-01-07",
+      "trough": 858.16,
+      "dd": -0.007827223012266904,
+      "recover_date": "2008-01-08",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2008-01-14",
+      "peak": 904.13,
+      "trough_date": "2008-01-21",
+      "trough": 865.0,
+      "dd": -0.04327917445500096,
+      "recover_date": "2008-01-24",
+      "total_days": 10
+    },
+    {
+      "peak_date": "2008-01-28",
+      "peak": 928.97,
+      "trough_date": "2008-01-29",
+      "trough": 923.76,
+      "dd": -0.005608361949255625,
+      "recover_date": "2008-01-30",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2008-01-30",
+      "peak": 929.4,
+      "trough_date": "2008-02-05",
+      "trough": 888.17,
+      "dd": -0.04436195394878417,
+      "recover_date": "2008-02-20",
+      "total_days": 21
+    },
+    {
+      "peak_date": "2008-02-21",
+      "peak": 946.1,
+      "trough_date": "2008-02-25",
+      "trough": 939.6,
+      "dd": -0.006870309692421528,
+      "recover_date": "2008-02-26",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2008-03-03",
+      "peak": 983.7,
+      "trough_date": "2008-03-04",
+      "trough": 964.01,
+      "dd": -0.020016265121480137,
+      "recover_date": "2008-03-05",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2008-03-05",
+      "peak": 989.8,
+      "trough_date": "2008-03-10",
+      "trough": 972.84,
+      "dd": -0.0171347747019599,
+      "recover_date": "2008-03-13",
+      "total_days": 8
+    },
+    {
+      "peak_date": "2008-03-14",
+      "peak": 1002.95,
+      "trough_date": "2008-11-12",
+      "trough": 712.3,
+      "dd": -0.2897951044418965,
+      "recover_date": "2009-09-30",
+      "total_days": 565
+    },
+    {
+      "peak_date": "2009-09-30",
+      "peak": 1007.42,
+      "trough_date": "2009-10-01",
+      "trough": 999.05,
+      "dd": -0.008308352027952548,
+      "recover_date": "2009-10-05",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2009-10-08",
+      "peak": 1054.85,
+      "trough_date": "2009-10-09",
+      "trough": 1048.45,
+      "dd": -0.006067213347869194,
+      "recover_date": "2009-10-12",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2009-10-13",
+      "peak": 1064.05,
+      "trough_date": "2009-10-28",
+      "trough": 1027.9,
+      "dd": -0.03397396738875036,
+      "recover_date": "2009-11-03",
+      "total_days": 21
+    },
+    {
+      "peak_date": "2009-11-04",
+      "peak": 1091.85,
+      "trough_date": "2009-11-05",
+      "trough": 1090.05,
+      "dd": -0.0016485781013875211,
+      "recover_date": "2009-11-06",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2009-11-11",
+      "peak": 1117.25,
+      "trough_date": "2009-11-12",
+      "trough": 1103.1,
+      "dd": -0.01266502573282624,
+      "recover_date": "2009-11-13",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2009-11-18",
+      "peak": 1145.25,
+      "trough_date": "2009-11-19",
+      "trough": 1144.25,
+      "dd": -0.0008731717965509977,
+      "recover_date": "2009-11-20",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2009-11-26",
+      "peak": 1191.95,
+      "trough_date": "2009-11-27",
+      "trough": 1177.05,
+      "dd": -0.012500524350853692,
+      "recover_date": "2009-12-01",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2009-12-02",
+      "peak": 1215.44,
+      "trough_date": "2010-02-08",
+      "trough": 1062.54,
+      "dd": -0.12579806489830847,
+      "recover_date": "2010-05-11",
+      "total_days": 160
+    },
+    {
+      "peak_date": "2010-05-12",
+      "peak": 1238.69,
+      "trough_date": "2010-05-21",
+      "trough": 1176.95,
+      "dd": -0.049842979276493726,
+      "recover_date": "2010-06-07",
+      "total_days": 26
+    },
+    {
+      "peak_date": "2010-06-07",
+      "peak": 1239.95,
+      "trough_date": "2010-06-10",
+      "trough": 1216.35,
+      "dd": -0.019033025525222902,
+      "recover_date": "2010-06-17",
+      "total_days": 10
+    },
+    {
+      "peak_date": "2010-06-18",
+      "peak": 1255.45,
+      "trough_date": "2010-07-27",
+      "trough": 1161.55,
+      "dd": -0.07479389860209495,
+      "recover_date": "2010-09-07",
+      "total_days": 81
+    },
+    {
+      "peak_date": "2010-09-07",
+      "peak": 1255.45,
+      "trough_date": "2010-09-09",
+      "trough": 1243.55,
+      "dd": -0.009478672985782088,
+      "recover_date": "2010-09-14",
+      "total_days": 7
+    },
+    {
+      "peak_date": "2010-09-14",
+      "peak": 1268.05,
+      "trough_date": "2010-09-15",
+      "trough": 1267.85,
+      "dd": -0.00015772248728362914,
+      "recover_date": "2010-09-16",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2010-09-16",
+      "peak": 1275.15,
+      "trough_date": "2010-09-17",
+      "trough": 1274.7,
+      "dd": -0.00035289965886364794,
+      "recover_date": "2010-09-20",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2010-09-24",
+      "peak": 1296.2,
+      "trough_date": "2010-09-27",
+      "trough": 1294.15,
+      "dd": -0.001581546057707106,
+      "recover_date": "2010-09-28",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2010-09-29",
+      "peak": 1309.7,
+      "trough_date": "2010-09-30",
+      "trough": 1308.1,
+      "dd": -0.0012216538138506428,
+      "recover_date": "2010-10-01",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2010-10-01",
+      "peak": 1318.95,
+      "trough_date": "2010-10-04",
+      "trough": 1315.12,
+      "dd": -0.00290382501232056,
+      "recover_date": "2010-10-05",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2010-10-06",
+      "peak": 1348.86,
+      "trough_date": "2010-10-07",
+      "trough": 1333.42,
+      "dd": -0.011446703141912318,
+      "recover_date": "2010-10-11",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2010-10-11",
+      "peak": 1353.8,
+      "trough_date": "2010-10-12",
+      "trough": 1350.15,
+      "dd": -0.0026961146402717517,
+      "recover_date": "2010-10-13",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2010-10-14",
+      "peak": 1380.9,
+      "trough_date": "2010-10-27",
+      "trough": 1325.25,
+      "dd": -0.040299804475342205,
+      "recover_date": "2010-11-04",
+      "total_days": 21
+    },
+    {
+      "peak_date": "2010-11-08",
+      "peak": 1409.5,
+      "trough_date": "2010-11-17",
+      "trough": 1336.0,
+      "dd": -0.052146151117417494,
+      "recover_date": "2010-12-03",
+      "total_days": 25
+    },
+    {
+      "peak_date": "2010-12-06",
+      "peak": 1423.59,
+      "trough_date": "2011-01-27",
+      "trough": 1313.7,
+      "dd": -0.07719216909362936,
+      "recover_date": "2011-03-01",
+      "total_days": 85
+    },
+    {
+      "peak_date": "2011-03-02",
+      "peak": 1434.4,
+      "trough_date": "2011-03-15",
+      "trough": 1395.45,
+      "dd": -0.02715421081985503,
+      "recover_date": "2011-03-23",
+      "total_days": 21
+    },
+    {
+      "peak_date": "2011-03-23",
+      "peak": 1437.2,
+      "trough_date": "2011-03-29",
+      "trough": 1418.3,
+      "dd": -0.013150570553854823,
+      "recover_date": "2011-04-05",
+      "total_days": 13
+    },
+    {
+      "peak_date": "2011-04-06",
+      "peak": 1459.55,
+      "trough_date": "2011-04-07",
+      "trough": 1457.95,
+      "dd": -0.0010962282895412567,
+      "recover_date": "2011-04-08",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2011-04-08",
+      "peak": 1473.5,
+      "trough_date": "2011-04-12",
+      "trough": 1452.85,
+      "dd": -0.014014251781472753,
+      "recover_date": "2011-04-14",
+      "total_days": 6
+    },
+    {
+      "peak_date": "2011-04-21",
+      "peak": 1504.65,
+      "trough_date": "2011-04-22",
+      "trough": 1503.8,
+      "dd": -0.0005649154288374092,
+      "recover_date": "2011-04-25",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2011-04-25",
+      "peak": 1506.8,
+      "trough_date": "2011-04-26",
+      "trough": 1506.15,
+      "dd": -0.000431377754181006,
+      "recover_date": "2011-04-27",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2011-04-29",
+      "peak": 1562.55,
+      "trough_date": "2011-05-05",
+      "trough": 1474.1,
+      "dd": -0.05660618860196476,
+      "recover_date": "2011-07-12",
+      "total_days": 74
+    },
+    {
+      "peak_date": "2011-07-18",
+      "peak": 1604.4,
+      "trough_date": "2011-07-19",
+      "trough": 1588.2,
+      "dd": -0.010097232610321694,
+      "recover_date": "2011-07-25",
+      "total_days": 7
+    },
+    {
+      "peak_date": "2011-07-26",
+      "peak": 1619.0,
+      "trough_date": "2011-07-27",
+      "trough": 1613.35,
+      "dd": -0.0034898085237801135,
+      "recover_date": "2011-07-29",
+      "total_days": 3
+    },
+    {
+      "peak_date": "2011-07-29",
+      "peak": 1625.7,
+      "trough_date": "2011-08-01",
+      "trough": 1619.26,
+      "dd": -0.0039613704865596455,
+      "recover_date": "2011-08-02",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2011-08-03",
+      "peak": 1661.4,
+      "trough_date": "2011-08-04",
+      "trough": 1646.2,
+      "dd": -0.009148910557361334,
+      "recover_date": "2011-08-08",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2011-08-10",
+      "peak": 1792.79,
+      "trough_date": "2011-08-12",
+      "trough": 1745.16,
+      "dd": -0.026567528823788544,
+      "recover_date": "2011-08-18",
+      "total_days": 8
+    },
+    {
+      "peak_date": "2011-08-22",
+      "peak": 1897.25,
+      "trough_date": "2011-08-24",
+      "trough": 1758.55,
+      "dd": -0.07310581104229807,
+      "recover_date": "2011-09-05",
+      "total_days": 14
+    },
+    {
+      "peak_date": "2011-09-05",
+      "peak": 1899.9,
+      "trough_date": "2015-12-17",
+      "trough": 1051.56,
+      "dd": -0.4465182378019896,
+      "recover_date": "2020-07-24",
+      "total_days": 3245
+    },
+    {
+      "peak_date": "2020-07-29",
+      "peak": 1970.64,
+      "trough_date": "2020-07-30",
+      "trough": 1956.49,
+      "dd": -0.007180408395242255,
+      "recover_date": "2020-07-31",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2020-08-06",
+      "peak": 2062.384,
+      "trough_date": "2022-09-26",
+      "trough": 1621.65,
+      "dd": -0.21370123119651818,
+      "recover_date": "2023-12-01",
+      "total_days": 1212
+    },
+    {
+      "peak_date": "2023-12-01",
+      "peak": 2071.29,
+      "trough_date": "2023-12-12",
+      "trough": 1979.25,
+      "dd": -0.044436076068536945,
+      "recover_date": "2023-12-27",
+      "total_days": 26
+    },
+    {
+      "peak_date": "2023-12-27",
+      "peak": 2077.47,
+      "trough_date": "2024-02-14",
+      "trough": 1991.94,
+      "dd": -0.04117026960678116,
+      "recover_date": "2024-03-01",
+      "total_days": 65
+    },
+    {
+      "peak_date": "2024-03-11",
+      "peak": 2182.58,
+      "trough_date": "2024-03-15",
+      "trough": 2156.04,
+      "dd": -0.012159920827644277,
+      "recover_date": "2024-03-20",
+      "total_days": 9
+    },
+    {
+      "peak_date": "2024-03-20",
+      "peak": 2186.08,
+      "trough_date": "2024-03-22",
+      "trough": 2165.4,
+      "dd": -0.009459855083071012,
+      "recover_date": "2024-03-27",
+      "total_days": 7
+    },
+    {
+      "peak_date": "2024-04-03",
+      "peak": 2299.54,
+      "trough_date": "2024-04-04",
+      "trough": 2290.78,
+      "dd": -0.0038094575436825595,
+      "recover_date": "2024-04-05",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2024-04-09",
+      "peak": 2352.11,
+      "trough_date": "2024-04-10",
+      "trough": 2333.39,
+      "dd": -0.007958811450144876,
+      "recover_date": "2024-04-11",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2024-04-11",
+      "peak": 2372.26,
+      "trough_date": "2024-04-12",
+      "trough": 2344.61,
+      "dd": -0.011655552089568588,
+      "recover_date": "2024-04-15",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2024-04-15",
+      "peak": 2382.95,
+      "trough_date": "2024-04-17",
+      "trough": 2361.14,
+      "dd": -0.009152521034851757,
+      "recover_date": "2024-04-19",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2024-04-19",
+      "peak": 2390.42,
+      "trough_date": "2024-04-30",
+      "trough": 2286.02,
+      "dd": -0.04367433338074489,
+      "recover_date": "2024-05-17",
+      "total_days": 28
+    },
+    {
+      "peak_date": "2024-05-20",
+      "peak": 2426.03,
+      "trough_date": "2024-06-07",
+      "trough": 2292.84,
+      "dd": -0.054900392822842314,
+      "recover_date": "2024-07-16",
+      "total_days": 57
+    },
+    {
+      "peak_date": "2024-07-16",
+      "peak": 2468.57,
+      "trough_date": "2024-07-25",
+      "trough": 2364.39,
+      "dd": -0.0422025707190804,
+      "recover_date": "2024-08-12",
+      "total_days": 27
+    },
+    {
+      "peak_date": "2024-08-12",
+      "peak": 2471.88,
+      "trough_date": "2024-08-14",
+      "trough": 2447.81,
+      "dd": -0.009737527711701333,
+      "recover_date": "2024-08-16",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2024-08-16",
+      "peak": 2506.96,
+      "trough_date": "2024-08-19",
+      "trough": 2504.1,
+      "dd": -0.0011408239461340175,
+      "recover_date": "2024-08-20",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2024-08-20",
+      "peak": 2513.88,
+      "trough_date": "2024-08-22",
+      "trough": 2484.57,
+      "dd": -0.011659267745477098,
+      "recover_date": "2024-08-26",
+      "total_days": 6
+    },
+    {
+      "peak_date": "2024-08-27",
+      "peak": 2524.44,
+      "trough_date": "2024-09-03",
+      "trough": 2492.89,
+      "dd": -0.012497821298981249,
+      "recover_date": "2024-09-12",
+      "total_days": 16
+    },
+    {
+      "peak_date": "2024-09-16",
+      "peak": 2582.29,
+      "trough_date": "2024-09-18",
+      "trough": 2559.11,
+      "dd": -0.008976528585093013,
+      "recover_date": "2024-09-19",
+      "total_days": 3
+    },
+    {
+      "peak_date": "2024-09-24",
+      "peak": 2657.01,
+      "trough_date": "2024-09-25",
+      "trough": 2656.89,
+      "dd": -4.516354850014892e-05,
+      "recover_date": "2024-09-26",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2024-09-26",
+      "peak": 2672.25,
+      "trough_date": "2024-10-09",
+      "trough": 2607.66,
+      "dd": -0.024170642716811686,
+      "recover_date": "2024-10-16",
+      "total_days": 20
+    },
+    {
+      "peak_date": "2024-10-18",
+      "peak": 2722.13,
+      "trough_date": "2024-10-21",
+      "trough": 2719.43,
+      "dd": -0.0009918703368319015,
+      "recover_date": "2024-10-22",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2024-10-22",
+      "peak": 2748.86,
+      "trough_date": "2024-10-23",
+      "trough": 2715.33,
+      "dd": -0.012197783808560736,
+      "recover_date": "2024-10-29",
+      "total_days": 7
+    },
+    {
+      "peak_date": "2024-10-30",
+      "peak": 2787.22,
+      "trough_date": "2024-11-15",
+      "trough": 2561.52,
+      "dd": -0.08097674385229725,
+      "recover_date": "2025-01-30",
+      "total_days": 92
+    },
+    {
+      "peak_date": "2025-02-05",
+      "peak": 2867.31,
+      "trough_date": "2025-02-06",
+      "trough": 2855.81,
+      "dd": -0.004010727825034643,
+      "recover_date": "2025-02-10",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2025-02-10",
+      "peak": 2907.92,
+      "trough_date": "2025-02-11",
+      "trough": 2897.38,
+      "dd": -0.003624583895017741,
+      "recover_date": "2025-02-13",
+      "total_days": 3
+    },
+    {
+      "peak_date": "2025-02-13",
+      "peak": 2928.26,
+      "trough_date": "2025-02-14",
+      "trough": 2882.85,
+      "dd": -0.015507502749072977,
+      "recover_date": "2025-02-18",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2025-02-18",
+      "peak": 2935.13,
+      "trough_date": "2025-02-19",
+      "trough": 2933.05,
+      "dd": -0.0007086568567661322,
+      "recover_date": "2025-02-20",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2025-02-20",
+      "peak": 2939.14,
+      "trough_date": "2025-02-21",
+      "trough": 2936.17,
+      "dd": -0.0010104996699714652,
+      "recover_date": "2025-02-24",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2025-02-24",
+      "peak": 2952.51,
+      "trough_date": "2025-02-28",
+      "trough": 2859.02,
+      "dd": -0.03166458369319669,
+      "recover_date": "2025-03-13",
+      "total_days": 17
+    },
+    {
+      "peak_date": "2025-03-13",
+      "peak": 2988.64,
+      "trough_date": "2025-03-14",
+      "trough": 2988.12,
+      "dd": -0.00017399218373570502,
+      "recover_date": "2025-03-17",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2025-03-19",
+      "peak": 3047.2,
+      "trough_date": "2025-03-24",
+      "trough": 3011.86,
+      "dd": -0.011597532160671942,
+      "recover_date": "2025-03-27",
+      "total_days": 8
+    },
+    {
+      "peak_date": "2025-03-31",
+      "peak": 3123.8,
+      "trough_date": "2025-04-01",
+      "trough": 3114.03,
+      "dd": -0.0031276009987835085,
+      "recover_date": "2025-04-02",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2025-04-02",
+      "peak": 3132.04,
+      "trough_date": "2025-04-07",
+      "trough": 2981.86,
+      "dd": -0.04794957918800524,
+      "recover_date": "2025-04-10",
+      "total_days": 8
+    },
+    {
+      "peak_date": "2025-04-11",
+      "peak": 3237.83,
+      "trough_date": "2025-04-14",
+      "trough": 3210.39,
+      "dd": -0.008474811833851681,
+      "recover_date": "2025-04-16",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2025-04-16",
+      "peak": 3342.95,
+      "trough_date": "2025-04-17",
+      "trough": 3327.04,
+      "dd": -0.0047592695074708535,
+      "recover_date": "2025-04-21",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2025-04-21",
+      "peak": 3424.25,
+      "trough_date": "2025-05-01",
+      "trough": 3237.86,
+      "dd": -0.05443235745053654,
+      "recover_date": "2025-05-06",
+      "total_days": 15
+    },
+    {
+      "peak_date": "2025-05-06",
+      "peak": 3430.36,
+      "trough_date": "2025-05-14",
+      "trough": 3177.32,
+      "dd": -0.07376485266852462,
+      "recover_date": "2025-06-13",
+      "total_days": 38
+    },
+    {
+      "peak_date": "2025-06-13",
+      "peak": 3432.45,
+      "trough_date": "2025-06-27",
+      "trough": 3274.37,
+      "dd": -0.046054567437253224,
+      "recover_date": "2025-08-29",
+      "total_days": 77
+    },
+    {
+      "peak_date": "2025-09-03",
+      "peak": 3558.93,
+      "trough_date": "2025-09-04",
+      "trough": 3545.63,
+      "dd": -0.0037370782791456003,
+      "recover_date": "2025-09-05",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2025-09-08",
+      "peak": 3635.68,
+      "trough_date": "2025-09-09",
+      "trough": 3626.13,
+      "dd": -0.0026267438278395616,
+      "recover_date": "2025-09-10",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2025-09-10",
+      "peak": 3640.44,
+      "trough_date": "2025-09-11",
+      "trough": 3633.81,
+      "dd": -0.0018212084253551586,
+      "recover_date": "2025-09-12",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2025-09-16",
+      "peak": 3689.6,
+      "trough_date": "2025-09-18",
+      "trough": 3644.27,
+      "dd": -0.012285884648742362,
+      "recover_date": "2025-09-22",
+      "total_days": 6
+    },
+    {
+      "peak_date": "2025-09-23",
+      "peak": 3763.93,
+      "trough_date": "2025-09-24",
+      "trough": 3735.88,
+      "dd": -0.007452317125982599,
+      "recover_date": "2025-09-29",
+      "total_days": 6
+    },
+    {
+      "peak_date": "2025-10-01",
+      "peak": 3865.49,
+      "trough_date": "2025-10-02",
+      "trough": 3856.39,
+      "dd": -0.0023541646725253607,
+      "recover_date": "2025-10-03",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2025-10-08",
+      "peak": 4041.45,
+      "trough_date": "2025-10-09",
+      "trough": 3976.05,
+      "dd": -0.016182310804290445,
+      "recover_date": "2025-10-13",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2025-10-16",
+      "peak": 4325.85,
+      "trough_date": "2025-10-17",
+      "trough": 4247.17,
+      "dd": -0.01818833292878863,
+      "recover_date": "2025-10-20",
+      "total_days": 4
+    },
+    {
+      "peak_date": "2025-10-20",
+      "peak": 4356.26,
+      "trough_date": "2025-10-29",
+      "trough": 3930.1,
+      "dd": -0.09782703511727953,
+      "recover_date": "2025-12-22",
+      "total_days": 63
+    },
+    {
+      "peak_date": "2025-12-23",
+      "peak": 4484.54,
+      "trough_date": "2025-12-24",
+      "trough": 4479.42,
+      "dd": -0.00114170015207804,
+      "recover_date": "2025-12-26",
+      "total_days": 3
+    },
+    {
+      "peak_date": "2025-12-26",
+      "peak": 4531.87,
+      "trough_date": "2025-12-31",
+      "trough": 4318.85,
+      "dd": -0.04700487878072401,
+      "recover_date": "2026-01-12",
+      "total_days": 17
+    },
+    {
+      "peak_date": "2026-01-12",
+      "peak": 4597.21,
+      "trough_date": "2026-01-13",
+      "trough": 4586.45,
+      "dd": -0.002340550029256927,
+      "recover_date": "2026-01-14",
+      "total_days": 2
+    },
+    {
+      "peak_date": "2026-01-14",
+      "peak": 4626.41,
+      "trough_date": "2026-01-16",
+      "trough": 4595.53,
+      "dd": -0.0066747218685763166,
+      "recover_date": "2026-01-19",
+      "total_days": 5
+    },
+    {
+      "peak_date": "2026-01-28",
+      "peak": 5414.84,
+      "trough_date": "2026-07-16",
+      "trough": 3976.26,
+      "dd": -0.2656735933102363,
+      "recover_date": null,
+      "total_days": 268
+    }
+  ]
+}

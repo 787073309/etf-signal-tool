@@ -1,0 +1,5514 @@
+{
+  "generated_at": "2026-10-13T23:30:07.399294+08:00",
+  "horizons": [
+    20,
+    60
+  ],
+  "walk_forward": true,
+  "note": "逐时点重算：第 i 时点只使用前 i+1 根K线；不含手续费/滑点/停牌/涨跌停。",
+  "symbols": [
+    {
+      "code": "512890",
+      "name": "红利低波ETF华泰柏瑞",
+      "group": "dividend_low_vol",
+      "bars": 800,
+      "first": "2023-06-21",
+      "last": "2026-10-13",
+      "walk_forward_points": 5,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 324,
+                "date": "2024-10-25",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": -0.01747930082796678
+              },
+              {
+                "index": 324,
+                "date": "2024-10-25",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": -0.0018399264029438367
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.01747930082796678,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.01747930082796678,
+            "max_drawdown_20d": -0.04129263913824066,
+            "sample_60d": 1,
+            "avg_return_60d": -0.0018399264029438367,
+            "win_rate_60d": 0.0,
+            "median_return_60d": -0.0018399264029438367,
+            "max_drawdown_60d": -0.06454465075154725
+          },
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 331,
+                "date": "2024-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-04），连续2日下行确认",
+                "return_20d": 0.0009107468123861207
+              },
+              {
+                "index": 331,
+                "date": "2024-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-04），连续2日下行确认",
+                "return_60d": -0.01821493624772319
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.0009107468123861207,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.0009107468123861207,
+            "max_drawdown_20d": -0.04129263913824066,
+            "sample_60d": 1,
+            "avg_return_60d": -0.01821493624772319,
+            "win_rate_60d": 1.0,
+            "median_return_60d": -0.01821493624772319,
+            "max_drawdown_60d": -0.06454465075154725
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 3,
+        "skipped_events": 0,
+        "signals": {
+          "daily_bottom": {
+            "name": "daily_bottom",
+            "label": "底背离",
+            "side": "divergence_bottom",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 150,
+                "date": "2024-01-30",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2023-12-21→2024-01-23 价格新低（0.8980→0.8860），DIF 抬升（-0.0046→-0.0014）；pivot2 于 2024-01-30 右侧确认，2024-01-30 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.058212058212058215
+              },
+              {
+                "index": 150,
+                "date": "2024-01-30",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2023-12-21→2024-01-23 价格新低（0.8980→0.8860），DIF 抬升（-0.0046→-0.0014）；pivot2 于 2024-01-30 右侧确认，2024-01-30 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.09459459459459452
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.058212058212058215,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.058212058212058215,
+            "max_drawdown_20d": -0.02639296187683282,
+            "sample_60d": 1,
+            "avg_return_60d": 0.09459459459459452,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.09459459459459452,
+            "max_drawdown_60d": -0.044280442804428
+          },
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 2,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 230,
+                "date": "2024-06-05",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-04-18→2024-05-29 价格新高（1.0940→1.1000），DIF 走低（0.0195→0.0127）；pivot2 于 2024-06-05 右侧确认，2024-06-05 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.0037735849056603765
+              },
+              {
+                "index": 787,
+                "date": "2026-09-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-08-03→2026-09-10 价格新高（1.2100→1.2170），DIF 走低（0.0191→0.0120）；pivot2 于 2026-09-17 右侧确认，2026-09-17 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": null
+              },
+              {
+                "index": 230,
+                "date": "2024-06-05",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-04-18→2024-05-29 价格新高（1.0940→1.1000），DIF 走低（0.0195→0.0127）；pivot2 于 2024-06-05 右侧确认，2024-06-05 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": -0.049056603773584895
+              },
+              {
+                "index": 787,
+                "date": "2026-09-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-08-03→2026-09-10 价格新高（1.2100→1.2170），DIF 走低（0.0191→0.0120）；pivot2 于 2026-09-17 右侧确认，2026-09-17 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": null
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.0037735849056603765,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.0037735849056603765,
+            "max_drawdown_20d": -0.036279069767441774,
+            "sample_60d": 1,
+            "avg_return_60d": -0.049056603773584895,
+            "win_rate_60d": 1.0,
+            "median_return_60d": -0.049056603773584895,
+            "max_drawdown_60d": -0.06759259259259276
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 1,
+          "index_range": [
+            150,
+            150
+          ],
+          "dates": [
+            "2024-01-30"
+          ],
+          "sample_20d": 1,
+          "return_20d": 0.058212058212058215,
+          "win_rate_20d": 1.0,
+          "median_return_20d": 0.058212058212058215,
+          "returns_20d": [
+            0.058212058212058215
+          ],
+          "max_further_drawdown_20d": -0.016632016632016633,
+          "max_gain_20d": 0.06340956340956327,
+          "sample_60d": 1,
+          "return_60d": 0.09459459459459452,
+          "win_rate_60d": 1.0,
+          "median_return_60d": 0.09459459459459452,
+          "returns_60d": [
+            0.09459459459459452
+          ],
+          "max_further_drawdown_60d": -0.016632016632016633,
+          "max_gain_60d": 0.126819126819127
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 2,
+          "index_range": [
+            230,
+            787
+          ],
+          "dates": [
+            "2024-06-05",
+            "2026-09-17"
+          ],
+          "sample_20d": 1,
+          "return_20d": 0.0037735849056603765,
+          "win_rate_20d": 0.0,
+          "median_return_20d": 0.0037735849056603765,
+          "returns_20d": [
+            0.0037735849056603765
+          ],
+          "decline_20d": 0.0037735849056603765,
+          "max_bounce_20d": 0.018867924528301883,
+          "sample_60d": 1,
+          "return_60d": -0.049056603773584895,
+          "win_rate_60d": 1.0,
+          "median_return_60d": -0.049056603773584895,
+          "returns_60d": [
+            -0.049056603773584895
+          ],
+          "decline_60d": -0.049056603773584895,
+          "max_bounce_60d": 0.018867924528301883
+        },
+        "by_signal": {
+          "daily_bottom": {
+            "label": "底背离后表现",
+            "side": "bottom",
+            "bearish": false,
+            "sample_size": 1,
+            "index_range": [
+              150,
+              150
+            ],
+            "dates": [
+              "2024-01-30"
+            ],
+            "sample_20d": 1,
+            "return_20d": 0.058212058212058215,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.058212058212058215,
+            "returns_20d": [
+              0.058212058212058215
+            ],
+            "max_further_drawdown_20d": -0.016632016632016633,
+            "max_gain_20d": 0.06340956340956327,
+            "sample_60d": 1,
+            "return_60d": 0.09459459459459452,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.09459459459459452,
+            "returns_60d": [
+              0.09459459459459452
+            ],
+            "max_further_drawdown_60d": -0.016632016632016633,
+            "max_gain_60d": 0.126819126819127
+          },
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 2,
+            "index_range": [
+              230,
+              787
+            ],
+            "dates": [
+              "2024-06-05",
+              "2026-09-17"
+            ],
+            "sample_20d": 1,
+            "return_20d": 0.0037735849056603765,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.0037735849056603765,
+            "returns_20d": [
+              0.0037735849056603765
+            ],
+            "decline_20d": 0.0037735849056603765,
+            "max_bounce_20d": 0.018867924528301883,
+            "sample_60d": 1,
+            "return_60d": -0.049056603773584895,
+            "win_rate_60d": 1.0,
+            "median_return_60d": -0.049056603773584895,
+            "returns_60d": [
+              -0.049056603773584895
+            ],
+            "decline_60d": -0.049056603773584895,
+            "max_bounce_60d": 0.018867924528301883
+          }
+        }
+      }
+    },
+    {
+      "code": "513630",
+      "name": "港股低波红利ETF摩根",
+      "group": "dividend_low_vol",
+      "bars": 686,
+      "first": "2023-12-08",
+      "last": "2026-10-13",
+      "walk_forward_points": 5,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 316,
+                "date": "2025-04-02",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": -0.0037565740045077956
+              },
+              {
+                "index": 316,
+                "date": "2025-04-02",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": 0.10368144252441791
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.0037565740045077956,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.0037565740045077956,
+            "max_drawdown_20d": -0.07790262172284634,
+            "sample_60d": 1,
+            "avg_return_60d": 0.10368144252441791,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.10368144252441791,
+            "max_drawdown_60d": -0.07790262172284634
+          },
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 319,
+                "date": "2025-04-08",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；MA20由此前上行转为下行（拐头日 2025-04-07），连续2日下行确认",
+                "return_20d": 0.09341998375304628
+              },
+              {
+                "index": 319,
+                "date": "2025-04-08",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；MA20由此前上行转为下行（拐头日 2025-04-07），连续2日下行确认",
+                "return_60d": 0.19577579203899265
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.09341998375304628,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.09341998375304628,
+            "max_drawdown_20d": -0.00909090909090915,
+            "sample_60d": 1,
+            "avg_return_60d": 0.19577579203899265,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.19577579203899265,
+            "max_drawdown_60d": -0.026443980514961773
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 4,
+        "skipped_events": 0,
+        "signals": {
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 4,
+            "sample_size": 4,
+            "events": [
+              {
+                "index": 245,
+                "date": "2024-12-13",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-10-23→2024-11-08 价格新高（1.2660→1.2820），DIF 走低（0.0316→0.0158）；pivot2 于 2024-11-15 右侧确认，2024-12-13 出现MACD柱由缩转向触发",
+                "return_20d": -0.021634615384615308
+              },
+              {
+                "index": 247,
+                "date": "2024-12-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-11-08→2024-12-10 价格新高（1.2820→1.2840），DIF 走低（0.0158→0.0058）；pivot2 于 2024-12-17 右侧确认，2024-12-17 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.0008097165991903799
+              },
+              {
+                "index": 429,
+                "date": "2025-09-15",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-07-30→2025-08-14 价格新高（1.5420→1.5520），DIF 走低（0.0257→0.0157）；pivot2 于 2025-08-21 右侧确认，2025-09-15 出现MACD柱由缩转向触发",
+                "return_20d": 0.01850670070197835
+              },
+              {
+                "index": 433,
+                "date": "2025-09-19",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-08-14→2025-09-12 价格新高（1.5520→1.5870），DIF 走低（0.0157→0.0131）；pivot2 于 2025-09-19 右侧确认，2025-09-19 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.045454545454545414
+              },
+              {
+                "index": 245,
+                "date": "2024-12-13",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-10-23→2024-11-08 价格新高（1.2660→1.2820），DIF 走低（0.0316→0.0158）；pivot2 于 2024-11-15 右侧确认，2024-12-13 出现MACD柱由缩转向触发",
+                "return_60d": 0.08253205128205132
+              },
+              {
+                "index": 247,
+                "date": "2024-12-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-11-08→2024-12-10 价格新高（1.2820→1.2840），DIF 走低（0.0158→0.0058）；pivot2 于 2024-12-17 右侧确认，2024-12-17 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.08744939271255059
+              },
+              {
+                "index": 429,
+                "date": "2025-09-15",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-07-30→2025-08-14 价格新高（1.5420→1.5520），DIF 走低（0.0257→0.0157）；pivot2 于 2025-08-21 右侧确认，2025-09-15 出现MACD柱由缩转向触发",
+                "return_60d": 0.01212507977026167
+              },
+              {
+                "index": 433,
+                "date": "2025-09-19",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-08-14→2025-09-12 价格新高（1.5520→1.5870），DIF 走低（0.0157→0.0131）；pivot2 于 2025-09-19 右侧确认，2025-09-19 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.0383116883116883
+              }
+            ],
+            "sample_20d": 4,
+            "avg_return_20d": 0.01037922854317952,
+            "win_rate_20d": 0.5,
+            "median_return_20d": 0.008848492051393986,
+            "max_drawdown_20d": -0.04683840749414514,
+            "sample_60d": 4,
+            "avg_return_60d": 0.05510455301913797,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.06042186979686981,
+            "max_drawdown_60d": -0.06979472140762477
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 0,
+          "index_range": null,
+          "dates": [],
+          "sample_20d": 0,
+          "return_20d": null,
+          "win_rate_20d": null,
+          "median_return_20d": null,
+          "returns_20d": [],
+          "max_further_drawdown_20d": null,
+          "max_gain_20d": null,
+          "sample_60d": 0,
+          "return_60d": null,
+          "win_rate_60d": null,
+          "median_return_60d": null,
+          "returns_60d": [],
+          "max_further_drawdown_60d": null,
+          "max_gain_60d": null
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 4,
+          "index_range": [
+            245,
+            433
+          ],
+          "dates": [
+            "2024-12-13",
+            "2024-12-17",
+            "2025-09-15",
+            "2025-09-19"
+          ],
+          "sample_20d": 4,
+          "return_20d": 0.01037922854317952,
+          "win_rate_20d": 0.5,
+          "median_return_20d": 0.008848492051393986,
+          "returns_20d": [
+            -0.021634615384615308,
+            -0.0008097165991903799,
+            0.01850670070197835,
+            0.045454545454545414
+          ],
+          "decline_20d": -0.021634615384615308,
+          "max_bounce_20d": 0.045454545454545414,
+          "sample_60d": 4,
+          "return_60d": 0.05510455301913797,
+          "win_rate_60d": 0.0,
+          "median_return_60d": 0.06042186979686981,
+          "returns_60d": [
+            0.08253205128205132,
+            0.08744939271255059,
+            0.01212507977026167,
+            0.0383116883116883
+          ],
+          "decline_60d": 0.01212507977026167,
+          "max_bounce_60d": 0.1071428571428572
+        },
+        "by_signal": {
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 4,
+            "index_range": [
+              245,
+              433
+            ],
+            "dates": [
+              "2024-12-13",
+              "2024-12-17",
+              "2025-09-15",
+              "2025-09-19"
+            ],
+            "sample_20d": 4,
+            "return_20d": 0.01037922854317952,
+            "win_rate_20d": 0.5,
+            "median_return_20d": 0.008848492051393986,
+            "returns_20d": [
+              -0.021634615384615308,
+              -0.0008097165991903799,
+              0.01850670070197835,
+              0.045454545454545414
+            ],
+            "decline_20d": -0.021634615384615308,
+            "max_bounce_20d": 0.045454545454545414,
+            "sample_60d": 4,
+            "return_60d": 0.05510455301913797,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.06042186979686981,
+            "returns_60d": [
+              0.08253205128205132,
+              0.08744939271255059,
+              0.01212507977026167,
+              0.0383116883116883
+            ],
+            "decline_60d": 0.01212507977026167,
+            "max_bounce_60d": 0.1071428571428572
+          }
+        }
+      }
+    },
+    {
+      "code": "563020",
+      "name": "红利低波ETF易方达",
+      "group": "dividend_low_vol",
+      "bars": 682,
+      "first": "2023-12-14",
+      "last": "2026-10-13",
+      "walk_forward_points": 4,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 319,
+                "date": "2025-04-14",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2025-04-11），连续2日下行确认",
+                "return_20d": 0.053370786516853785
+              },
+              {
+                "index": 319,
+                "date": "2025-04-14",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2025-04-11），连续2日下行确认",
+                "return_60d": 0.1264044943820224
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.053370786516853785,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.053370786516853785,
+            "max_drawdown_20d": -0.020776874435410875,
+            "sample_60d": 1,
+            "avg_return_60d": 0.1264044943820224,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.1264044943820224,
+            "max_drawdown_60d": -0.020776874435410875
+          },
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 321,
+                "date": "2025-04-16",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": 0.02658111824014675
+              },
+              {
+                "index": 321,
+                "date": "2025-04-16",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": 0.09807516040329967
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.02658111824014675,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.02658111824014675,
+            "max_drawdown_20d": -0.020776874435410986,
+            "sample_60d": 1,
+            "avg_return_60d": 0.09807516040329967,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.09807516040329967,
+            "max_drawdown_60d": -0.020776874435410986
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "daily_bottom": {
+            "name": "daily_bottom",
+            "label": "底背离",
+            "side": "divergence_bottom",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 548,
+                "date": "2026-03-25",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2025-12-17→2026-02-03 价格新低（1.1450→1.1280），DIF 抬升（-0.0107→-0.0042）；pivot2 于 2026-02-10 右侧确认，2026-03-25 出现MACD柱由缩转向触发",
+                "return_20d": 0.012809564474807855
+              },
+              {
+                "index": 548,
+                "date": "2026-03-25",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2025-12-17→2026-02-03 价格新低（1.1450→1.1280），DIF 抬升（-0.0107→-0.0042）；pivot2 于 2026-02-10 右侧确认，2026-03-25 出现MACD柱由缩转向触发",
+                "return_60d": -0.07685738684884724
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.012809564474807855,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.012809564474807855,
+            "max_drawdown_20d": -0.02020202020202022,
+            "sample_60d": 1,
+            "avg_return_60d": -0.07685738684884724,
+            "win_rate_60d": 0.0,
+            "median_return_60d": -0.07685738684884724,
+            "max_drawdown_60d": -0.09006734006734018
+          },
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 0,
+            "events": [
+              {
+                "index": 669,
+                "date": "2026-09-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-08-03→2026-09-10 价格新高（1.1910→1.1970），DIF 走低（0.0186→0.0116）；pivot2 于 2026-09-17 右侧确认，2026-09-17 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": null
+              },
+              {
+                "index": 669,
+                "date": "2026-09-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-08-03→2026-09-10 价格新高（1.1910→1.1970），DIF 走低（0.0186→0.0116）；pivot2 于 2026-09-17 右侧确认，2026-09-17 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": null
+              }
+            ],
+            "sample_20d": 0,
+            "avg_return_20d": null,
+            "win_rate_20d": null,
+            "median_return_20d": null,
+            "max_drawdown_20d": null,
+            "sample_60d": 0,
+            "avg_return_60d": null,
+            "win_rate_60d": null,
+            "median_return_60d": null,
+            "max_drawdown_60d": null
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 1,
+          "index_range": [
+            548,
+            548
+          ],
+          "dates": [
+            "2026-03-25"
+          ],
+          "sample_20d": 1,
+          "return_20d": 0.012809564474807855,
+          "win_rate_20d": 1.0,
+          "median_return_20d": 0.012809564474807855,
+          "returns_20d": [
+            0.012809564474807855
+          ],
+          "max_further_drawdown_20d": -0.005977796754910392,
+          "max_gain_20d": 0.014517506404782221,
+          "sample_60d": 1,
+          "return_60d": -0.07685738684884724,
+          "win_rate_60d": 0.0,
+          "median_return_60d": -0.07685738684884724,
+          "returns_60d": [
+            -0.07685738684884724
+          ],
+          "max_further_drawdown_60d": -0.07685738684884724,
+          "max_gain_60d": 0.014517506404782221
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 1,
+          "index_range": [
+            669,
+            669
+          ],
+          "dates": [
+            "2026-09-17"
+          ],
+          "sample_20d": 0,
+          "return_20d": null,
+          "win_rate_20d": null,
+          "median_return_20d": null,
+          "returns_20d": [],
+          "decline_20d": null,
+          "max_bounce_20d": null,
+          "sample_60d": 0,
+          "return_60d": null,
+          "win_rate_60d": null,
+          "median_return_60d": null,
+          "returns_60d": [],
+          "decline_60d": null,
+          "max_bounce_60d": null
+        },
+        "by_signal": {
+          "daily_bottom": {
+            "label": "底背离后表现",
+            "side": "bottom",
+            "bearish": false,
+            "sample_size": 1,
+            "index_range": [
+              548,
+              548
+            ],
+            "dates": [
+              "2026-03-25"
+            ],
+            "sample_20d": 1,
+            "return_20d": 0.012809564474807855,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.012809564474807855,
+            "returns_20d": [
+              0.012809564474807855
+            ],
+            "max_further_drawdown_20d": -0.005977796754910392,
+            "max_gain_20d": 0.014517506404782221,
+            "sample_60d": 1,
+            "return_60d": -0.07685738684884724,
+            "win_rate_60d": 0.0,
+            "median_return_60d": -0.07685738684884724,
+            "returns_60d": [
+              -0.07685738684884724
+            ],
+            "max_further_drawdown_60d": -0.07685738684884724,
+            "max_gain_60d": 0.014517506404782221
+          },
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 1,
+            "index_range": [
+              669,
+              669
+            ],
+            "dates": [
+              "2026-09-17"
+            ],
+            "sample_20d": 0,
+            "return_20d": null,
+            "win_rate_20d": null,
+            "median_return_20d": null,
+            "returns_20d": [],
+            "decline_20d": null,
+            "max_bounce_20d": null,
+            "sample_60d": 0,
+            "return_60d": null,
+            "win_rate_60d": null,
+            "median_return_60d": null,
+            "returns_60d": [],
+            "decline_60d": null,
+            "max_bounce_60d": null
+          }
+        }
+      }
+    },
+    {
+      "code": "515450",
+      "name": "红利低波50ETF南方",
+      "group": "dividend_low_vol",
+      "bars": 800,
+      "first": "2023-06-21",
+      "last": "2026-10-13",
+      "walk_forward_points": 5,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 324,
+                "date": "2024-10-25",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": -0.0048154093097912964
+              },
+              {
+                "index": 324,
+                "date": "2024-10-25",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": 0.03130016051364359
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.0048154093097912964,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.0048154093097912964,
+            "max_drawdown_20d": -0.043209876543209846,
+            "sample_60d": 1,
+            "avg_return_60d": 0.03130016051364359,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.03130016051364359,
+            "max_drawdown_60d": -0.07448377581120957
+          },
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 331,
+                "date": "2024-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-04），连续2日下行确认",
+                "return_20d": 0.020602218700475516
+              },
+              {
+                "index": 331,
+                "date": "2024-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-04），连续2日下行确认",
+                "return_60d": 0.014263074484944571
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.020602218700475516,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.020602218700475516,
+            "max_drawdown_20d": -0.04320987654321007,
+            "sample_60d": 1,
+            "avg_return_60d": 0.014263074484944571,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.014263074484944571,
+            "max_drawdown_60d": -0.07448377581120957
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 5,
+        "skipped_events": 0,
+        "signals": {
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 4,
+            "sample_size": 4,
+            "events": [
+              {
+                "index": 206,
+                "date": "2024-04-29",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-03-11→2024-04-22 价格新高（1.1340→1.1890），DIF 走低（0.0237→0.0199）；pivot2 于 2024-04-29 右侧确认，2024-04-29 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.030728709394205467
+              },
+              {
+                "index": 452,
+                "date": "2025-05-08",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-04-03→2025-04-28 价格新高（1.3270→1.3280），DIF 走低（0.0095→0.0065）；pivot2 于 2025-05-08 右侧确认，2025-05-08 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.021986353297953176
+              },
+              {
+                "index": 533,
+                "date": "2025-09-01",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-08-08→2025-08-25 价格新高（1.4000→1.4030），DIF 走低（0.0022→0.0003）；pivot2 于 2025-09-01 右侧确认，2025-09-01 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.01687454145267786
+              },
+              {
+                "index": 695,
+                "date": "2026-05-11",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-03-31→2026-04-29 价格新高（1.4240→1.4250），DIF 走低（0.0032→0.0024）；pivot2 于 2026-05-11 右侧确认，2026-05-11 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.01912181303116145
+              },
+              {
+                "index": 206,
+                "date": "2024-04-29",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-03-11→2024-04-22 价格新高（1.1340→1.1890），DIF 走低（0.0237→0.0199）；pivot2 于 2024-04-29 右侧确认，2024-04-29 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.005267778753292429
+              },
+              {
+                "index": 452,
+                "date": "2025-05-08",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-04-03→2025-04-28 价格新高（1.3270→1.3280），DIF 走低（0.0095→0.0065）；pivot2 于 2025-05-08 右侧确认，2025-05-08 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.04094010614101595
+              },
+              {
+                "index": 533,
+                "date": "2025-09-01",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-08-08→2025-08-25 价格新高（1.4000→1.4030），DIF 走低（0.0022→0.0003）；pivot2 于 2025-09-01 右侧确认，2025-09-01 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.03008070432868659
+              },
+              {
+                "index": 695,
+                "date": "2026-05-11",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-03-31→2026-04-29 价格新高（1.4240→1.4250），DIF 走低（0.0032→0.0024）；pivot2 于 2026-05-11 右侧确认，2026-05-11 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": -0.003541076487252104
+              }
+            ],
+            "sample_20d": 4,
+            "avg_return_20d": 0.004179677052079833,
+            "win_rate_20d": 0.5,
+            "median_return_20d": 0.002555905922637658,
+            "max_drawdown_20d": -0.03498542274052485,
+            "sample_60d": 4,
+            "avg_return_60d": 0.018186878183935717,
+            "win_rate_60d": 0.25,
+            "median_return_60d": 0.01767424154098951,
+            "max_drawdown_60d": -0.09570724841660816
+          },
+          "daily_bottom": {
+            "name": "daily_bottom",
+            "label": "底背离",
+            "side": "divergence_bottom",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 641,
+                "date": "2026-02-10",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2025-12-30→2026-02-03 价格新低（1.3650→1.3590），DIF 抬升（-0.0058→-0.0011）；pivot2 于 2026-02-10 右侧确认，2026-02-10 出现DIF上穿DEA金叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.02066999287241611
+              },
+              {
+                "index": 641,
+                "date": "2026-02-10",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2025-12-30→2026-02-03 价格新低（1.3650→1.3590），DIF 抬升（-0.0058→-0.0011）；pivot2 于 2026-02-10 右侧确认，2026-02-10 出现DIF上穿DEA金叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.006414825374198019
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.02066999287241611,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.02066999287241611,
+            "max_drawdown_20d": -0.014935988620199181,
+            "sample_60d": 1,
+            "avg_return_60d": 0.006414825374198019,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.006414825374198019,
+            "max_drawdown_60d": -0.04510756419153372
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 1,
+          "index_range": [
+            641,
+            641
+          ],
+          "dates": [
+            "2026-02-10"
+          ],
+          "sample_20d": 1,
+          "return_20d": 0.02066999287241611,
+          "win_rate_20d": 1.0,
+          "median_return_20d": 0.02066999287241611,
+          "returns_20d": [
+            0.02066999287241611
+          ],
+          "max_further_drawdown_20d": -0.01282965074839626,
+          "max_gain_20d": 0.02708481824661435,
+          "sample_60d": 1,
+          "return_60d": 0.006414825374198019,
+          "win_rate_60d": 1.0,
+          "median_return_60d": 0.006414825374198019,
+          "returns_60d": [
+            0.006414825374198019
+          ],
+          "max_further_drawdown_60d": -0.0192444761225945,
+          "max_gain_60d": 0.02708481824661435
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 4,
+          "index_range": [
+            206,
+            695
+          ],
+          "dates": [
+            "2024-04-29",
+            "2025-05-08",
+            "2025-09-01",
+            "2026-05-11"
+          ],
+          "sample_20d": 4,
+          "return_20d": 0.004179677052079833,
+          "win_rate_20d": 0.5,
+          "median_return_20d": 0.002555905922637658,
+          "returns_20d": [
+            0.030728709394205467,
+            0.021986353297953176,
+            -0.01687454145267786,
+            -0.01912181303116145
+          ],
+          "decline_20d": -0.01912181303116145,
+          "max_bounce_20d": 0.03863037752414411,
+          "sample_60d": 4,
+          "return_60d": 0.018186878183935717,
+          "win_rate_60d": 0.25,
+          "median_return_60d": 0.01767424154098951,
+          "returns_60d": [
+            0.005267778753292429,
+            0.04094010614101595,
+            0.03008070432868659,
+            -0.003541076487252104
+          ],
+          "decline_60d": -0.003541076487252104,
+          "max_bounce_60d": 0.07657316148597415
+        },
+        "by_signal": {
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 4,
+            "index_range": [
+              206,
+              695
+            ],
+            "dates": [
+              "2024-04-29",
+              "2025-05-08",
+              "2025-09-01",
+              "2026-05-11"
+            ],
+            "sample_20d": 4,
+            "return_20d": 0.004179677052079833,
+            "win_rate_20d": 0.5,
+            "median_return_20d": 0.002555905922637658,
+            "returns_20d": [
+              0.030728709394205467,
+              0.021986353297953176,
+              -0.01687454145267786,
+              -0.01912181303116145
+            ],
+            "decline_20d": -0.01912181303116145,
+            "max_bounce_20d": 0.03863037752414411,
+            "sample_60d": 4,
+            "return_60d": 0.018186878183935717,
+            "win_rate_60d": 0.25,
+            "median_return_60d": 0.01767424154098951,
+            "returns_60d": [
+              0.005267778753292429,
+              0.04094010614101595,
+              0.03008070432868659,
+              -0.003541076487252104
+            ],
+            "decline_60d": -0.003541076487252104,
+            "max_bounce_60d": 0.07657316148597415
+          },
+          "daily_bottom": {
+            "label": "底背离后表现",
+            "side": "bottom",
+            "bearish": false,
+            "sample_size": 1,
+            "index_range": [
+              641,
+              641
+            ],
+            "dates": [
+              "2026-02-10"
+            ],
+            "sample_20d": 1,
+            "return_20d": 0.02066999287241611,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.02066999287241611,
+            "returns_20d": [
+              0.02066999287241611
+            ],
+            "max_further_drawdown_20d": -0.01282965074839626,
+            "max_gain_20d": 0.02708481824661435,
+            "sample_60d": 1,
+            "return_60d": 0.006414825374198019,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.006414825374198019,
+            "returns_60d": [
+              0.006414825374198019
+            ],
+            "max_further_drawdown_60d": -0.0192444761225945,
+            "max_gain_60d": 0.02708481824661435
+          }
+        }
+      }
+    },
+    {
+      "code": "159545",
+      "name": "港股通红利低波ETF易方达",
+      "group": "dividend_low_vol",
+      "bars": 604,
+      "first": "2024-04-15",
+      "last": "2026-10-13",
+      "walk_forward_points": 4,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 318,
+                "date": "2025-08-05",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": -0.025143678160919447
+              },
+              {
+                "index": 318,
+                "date": "2025-08-05",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": 0.030890804597701216
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.025143678160919447,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.025143678160919447,
+            "max_drawdown_20d": -0.042402826855123754,
+            "sample_60d": 1,
+            "avg_return_60d": 0.030890804597701216,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.030890804597701216,
+            "max_drawdown_60d": -0.0558303886925795
+          },
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 329,
+                "date": "2025-08-20",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2025-08-19），连续2日下行确认",
+                "return_20d": -0.0007215007215006786
+              },
+              {
+                "index": 329,
+                "date": "2025-08-20",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2025-08-19），连续2日下行确认",
+                "return_60d": 0.04761904761904767
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.0007215007215006786,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.0007215007215006786,
+            "max_drawdown_20d": -0.03591954022988486,
+            "sample_60d": 1,
+            "avg_return_60d": 0.04761904761904767,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.04761904761904767,
+            "max_drawdown_60d": -0.04022988505747105
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 2,
+            "sample_size": 2,
+            "events": [
+              {
+                "index": 165,
+                "date": "2024-12-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-11-08→2024-12-10 价格新高（1.1470→1.1480），DIF 走低（0.0253→0.0084）；pivot2 于 2024-12-17 右侧确认，2024-12-17 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.00907441016333943
+              },
+              {
+                "index": 270,
+                "date": "2025-05-28",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-03-20→2025-05-21 价格新高（1.2250→1.2400），DIF 走低（0.0223→0.0201）；pivot2 于 2025-05-28 右侧确认，2025-05-28 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.07125506072874477
+              },
+              {
+                "index": 165,
+                "date": "2024-12-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-11-08→2024-12-10 价格新高（1.1470→1.1480），DIF 走低（0.0253→0.0084）；pivot2 于 2024-12-17 右侧确认，2024-12-17 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.09891107078039929
+              },
+              {
+                "index": 270,
+                "date": "2025-05-28",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-03-20→2025-05-21 价格新高（1.2250→1.2400），DIF 走低（0.0223→0.0201）；pivot2 于 2025-05-28 右侧确认，2025-05-28 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.12631578947368416
+              }
+            ],
+            "sample_20d": 2,
+            "avg_return_20d": 0.03109032528270267,
+            "win_rate_20d": 0.5,
+            "median_return_20d": 0.03109032528270267,
+            "max_drawdown_20d": -0.06397896581945672,
+            "sample_60d": 2,
+            "avg_return_60d": 0.11261343012704172,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.11261343012704172,
+            "max_drawdown_60d": -0.06397896581945672
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 0,
+          "index_range": null,
+          "dates": [],
+          "sample_20d": 0,
+          "return_20d": null,
+          "win_rate_20d": null,
+          "median_return_20d": null,
+          "returns_20d": [],
+          "max_further_drawdown_20d": null,
+          "max_gain_20d": null,
+          "sample_60d": 0,
+          "return_60d": null,
+          "win_rate_60d": null,
+          "median_return_60d": null,
+          "returns_60d": [],
+          "max_further_drawdown_60d": null,
+          "max_gain_60d": null
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 2,
+          "index_range": [
+            165,
+            270
+          ],
+          "dates": [
+            "2024-12-17",
+            "2025-05-28"
+          ],
+          "sample_20d": 2,
+          "return_20d": 0.03109032528270267,
+          "win_rate_20d": 0.5,
+          "median_return_20d": 0.03109032528270267,
+          "returns_20d": [
+            -0.00907441016333943,
+            0.07125506072874477
+          ],
+          "decline_20d": -0.00907441016333943,
+          "max_bounce_20d": 0.07530364372469633,
+          "sample_60d": 2,
+          "return_60d": 0.11261343012704172,
+          "win_rate_60d": 0.0,
+          "median_return_60d": 0.11261343012704172,
+          "returns_60d": [
+            0.09891107078039929,
+            0.12631578947368416
+          ],
+          "decline_60d": 0.09891107078039929,
+          "max_bounce_60d": 0.14574898785425106
+        },
+        "by_signal": {
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 2,
+            "index_range": [
+              165,
+              270
+            ],
+            "dates": [
+              "2024-12-17",
+              "2025-05-28"
+            ],
+            "sample_20d": 2,
+            "return_20d": 0.03109032528270267,
+            "win_rate_20d": 0.5,
+            "median_return_20d": 0.03109032528270267,
+            "returns_20d": [
+              -0.00907441016333943,
+              0.07125506072874477
+            ],
+            "decline_20d": -0.00907441016333943,
+            "max_bounce_20d": 0.07530364372469633,
+            "sample_60d": 2,
+            "return_60d": 0.11261343012704172,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.11261343012704172,
+            "returns_60d": [
+              0.09891107078039929,
+              0.12631578947368416
+            ],
+            "decline_60d": 0.09891107078039929,
+            "max_bounce_60d": 0.14574898785425106
+          }
+        }
+      }
+    },
+    {
+      "code": "159307",
+      "name": "红利低波100ETF博时",
+      "group": "dividend_low_vol",
+      "bars": 596,
+      "first": "2024-04-25",
+      "last": "2026-10-13",
+      "walk_forward_points": 4,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 320,
+                "date": "2025-08-19",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2025-08-18），连续2日下行确认",
+                "return_20d": -0.006849315068493289
+              },
+              {
+                "index": 320,
+                "date": "2025-08-19",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2025-08-18），连续2日下行确认",
+                "return_60d": 0.03326810176125239
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.006849315068493289,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.006849315068493289,
+            "max_drawdown_20d": -0.030563514804202607,
+            "sample_60d": 1,
+            "avg_return_60d": 0.03326810176125239,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.03326810176125239,
+            "max_drawdown_60d": -0.045845272206303744
+          },
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 326,
+                "date": "2025-08-27",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": -0.02142161635832529
+              },
+              {
+                "index": 326,
+                "date": "2025-08-27",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": 0.0107108081791627
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.02142161635832529,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.02142161635832529,
+            "max_drawdown_20d": -0.02821011673151763,
+            "sample_60d": 1,
+            "avg_return_60d": 0.0107108081791627,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.0107108081791627,
+            "max_drawdown_60d": -0.0398886827458258
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 3,
+        "skipped_events": 0,
+        "signals": {
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 3,
+            "sample_size": 3,
+            "events": [
+              {
+                "index": 135,
+                "date": "2024-11-15",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-10-21→2024-11-08 价格新高（0.9490→0.9850），DIF 走低（0.0289→0.0210）；pivot2 于 2024-11-15 右侧确认，2024-11-15 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.03735325506937026
+              },
+              {
+                "index": 157,
+                "date": "2024-12-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-11-08→2024-12-10 价格新高（0.9850→0.9980），DIF 走低（0.0210→0.0105）；pivot2 于 2024-12-17 右侧确认，2024-12-17 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.045174537987679564
+              },
+              {
+                "index": 276,
+                "date": "2025-06-18",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-05-23→2025-06-11 价格新高（0.9850→0.9880），DIF 走低（0.0075→0.0056）；pivot2 于 2025-06-18 右侧确认，2025-06-18 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.03476482617586907
+              },
+              {
+                "index": 135,
+                "date": "2024-11-15",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-10-21→2024-11-08 价格新高（0.9490→0.9850），DIF 走低（0.0289→0.0210）；pivot2 于 2024-11-15 右侧确认，2024-11-15 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.005336179295624133
+              },
+              {
+                "index": 157,
+                "date": "2024-12-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-11-08→2024-12-10 价格新高（0.9850→0.9980），DIF 走低（0.0210→0.0105）；pivot2 于 2024-12-17 右侧确认，2024-12-17 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": -0.02053388090349073
+              },
+              {
+                "index": 276,
+                "date": "2025-06-18",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-05-23→2025-06-11 价格新高（0.9850→0.9880），DIF 走低（0.0075→0.0056）；pivot2 于 2025-06-18 右侧确认，2025-06-18 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.04601226993865026
+              }
+            ],
+            "sample_20d": 3,
+            "avg_return_20d": 0.008981181085853255,
+            "win_rate_20d": 0.3333333333333333,
+            "median_return_20d": 0.03476482617586907,
+            "max_drawdown_20d": -0.07019328585961337,
+            "sample_60d": 3,
+            "avg_return_60d": 0.010271522776927888,
+            "win_rate_60d": 0.3333333333333333,
+            "median_return_60d": 0.005336179295624133,
+            "max_drawdown_60d": -0.07583417593528807
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 0,
+          "index_range": null,
+          "dates": [],
+          "sample_20d": 0,
+          "return_20d": null,
+          "win_rate_20d": null,
+          "median_return_20d": null,
+          "returns_20d": [],
+          "max_further_drawdown_20d": null,
+          "max_gain_20d": null,
+          "sample_60d": 0,
+          "return_60d": null,
+          "win_rate_60d": null,
+          "median_return_60d": null,
+          "returns_60d": [],
+          "max_further_drawdown_60d": null,
+          "max_gain_60d": null
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 3,
+          "index_range": [
+            135,
+            276
+          ],
+          "dates": [
+            "2024-11-15",
+            "2024-12-17",
+            "2025-06-18"
+          ],
+          "sample_20d": 3,
+          "return_20d": 0.008981181085853255,
+          "win_rate_20d": 0.3333333333333333,
+          "median_return_20d": 0.03476482617586907,
+          "returns_20d": [
+            0.03735325506937026,
+            -0.045174537987679564,
+            0.03476482617586907
+          ],
+          "decline_20d": -0.045174537987679564,
+          "max_bounce_20d": 0.05549626467449298,
+          "sample_60d": 3,
+          "return_60d": 0.010271522776927888,
+          "win_rate_60d": 0.3333333333333333,
+          "median_return_60d": 0.005336179295624133,
+          "returns_60d": [
+            0.005336179295624133,
+            -0.02053388090349073,
+            0.04601226993865026
+          ],
+          "decline_60d": -0.02053388090349073,
+          "max_bounce_60d": 0.07055214723926384
+        },
+        "by_signal": {
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 3,
+            "index_range": [
+              135,
+              276
+            ],
+            "dates": [
+              "2024-11-15",
+              "2024-12-17",
+              "2025-06-18"
+            ],
+            "sample_20d": 3,
+            "return_20d": 0.008981181085853255,
+            "win_rate_20d": 0.3333333333333333,
+            "median_return_20d": 0.03476482617586907,
+            "returns_20d": [
+              0.03735325506937026,
+              -0.045174537987679564,
+              0.03476482617586907
+            ],
+            "decline_20d": -0.045174537987679564,
+            "max_bounce_20d": 0.05549626467449298,
+            "sample_60d": 3,
+            "return_60d": 0.010271522776927888,
+            "win_rate_60d": 0.3333333333333333,
+            "median_return_60d": 0.005336179295624133,
+            "returns_60d": [
+              0.005336179295624133,
+              -0.02053388090349073,
+              0.04601226993865026
+            ],
+            "decline_60d": -0.02053388090349073,
+            "max_bounce_60d": 0.07055214723926384
+          }
+        }
+      }
+    },
+    {
+      "code": "515100",
+      "name": "红利低波100ETF景顺",
+      "group": "dividend_low_vol",
+      "bars": 800,
+      "first": "2023-06-21",
+      "last": "2026-10-13",
+      "walk_forward_points": 4,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 331,
+                "date": "2024-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-04），连续2日下行确认",
+                "return_20d": 0.0066225165562914245
+              },
+              {
+                "index": 331,
+                "date": "2024-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-04），连续2日下行确认",
+                "return_60d": -0.030169242089771786
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.0066225165562914245,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.0066225165562914245,
+            "max_drawdown_20d": -0.05368647100930557,
+            "sample_60d": 1,
+            "avg_return_60d": -0.030169242089771786,
+            "win_rate_60d": 1.0,
+            "median_return_60d": -0.030169242089771786,
+            "max_drawdown_60d": -0.07478632478632474
+          },
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 338,
+                "date": "2024-11-14",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": 0.043090638930163294
+              },
+              {
+                "index": 338,
+                "date": "2024-11-14",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": -0.006686478454680622
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.043090638930163294,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.043090638930163294,
+            "max_drawdown_20d": -0.030080704328686703,
+            "sample_60d": 1,
+            "avg_return_60d": -0.006686478454680622,
+            "win_rate_60d": 0.0,
+            "median_return_60d": -0.006686478454680622,
+            "max_drawdown_60d": -0.07478632478632474
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 3,
+        "skipped_events": 0,
+        "signals": {
+          "daily_bottom": {
+            "name": "daily_bottom",
+            "label": "底背离",
+            "side": "divergence_bottom",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 270,
+                "date": "2024-08-01",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-09→2024-07-25 价格新低（1.2060→1.1980），DIF 抬升（-0.0088→-0.0080）；pivot2 于 2024-08-01 右侧确认，2024-08-01 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.03924775143090764
+              },
+              {
+                "index": 270,
+                "date": "2024-08-01",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-09→2024-07-25 价格新低（1.2060→1.1980），DIF 抬升（-0.0088→-0.0080）；pivot2 于 2024-08-01 右侧确认，2024-08-01 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.09157808667211764
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.03924775143090764,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.03924775143090764,
+            "max_drawdown_20d": -0.03924775143090764,
+            "sample_60d": 1,
+            "avg_return_60d": 0.09157808667211764,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.09157808667211764,
+            "max_drawdown_60d": -0.08830744071954222
+          },
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 2,
+            "sample_size": 2,
+            "events": [
+              {
+                "index": 479,
+                "date": "2025-06-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-05-23→2025-06-10 价格新高（1.3910→1.3920），DIF 走低（0.0099→0.0073）；pivot2 于 2025-06-17 右侧确认，2025-06-17 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.035584604212055115
+              },
+              {
+                "index": 612,
+                "date": "2025-12-29",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-10-24→2025-12-03 价格新高（1.4750→1.4850），DIF 走低（0.0089→0.0007）；pivot2 于 2025-12-10 右侧确认，2025-12-29 出现MACD柱由缩转向触发",
+                "return_20d": -0.0006954102920722072
+              },
+              {
+                "index": 479,
+                "date": "2025-06-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-05-23→2025-06-10 价格新高（1.3910→1.3920），DIF 走低（0.0099→0.0073）；pivot2 于 2025-06-17 右侧确认，2025-06-17 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.050108932461873534
+              },
+              {
+                "index": 612,
+                "date": "2025-12-29",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-10-24→2025-12-03 价格新高（1.4750→1.4850），DIF 走低（0.0089→0.0007）；pivot2 于 2025-12-10 右侧确认，2025-12-29 出现MACD柱由缩转向触发",
+                "return_60d": 0.018080667593880495
+              }
+            ],
+            "sample_20d": 2,
+            "avg_return_20d": 0.017444596959991454,
+            "win_rate_20d": 0.5,
+            "median_return_20d": 0.017444596959991454,
+            "max_drawdown_20d": -0.01947148817802502,
+            "sample_60d": 2,
+            "avg_return_60d": 0.034094800027877015,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.034094800027877015,
+            "max_drawdown_60d": -0.04557640750670244
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 1,
+          "index_range": [
+            270,
+            270
+          ],
+          "dates": [
+            "2024-08-01"
+          ],
+          "sample_20d": 1,
+          "return_20d": -0.03924775143090764,
+          "win_rate_20d": 0.0,
+          "median_return_20d": -0.03924775143090764,
+          "returns_20d": [
+            -0.03924775143090764
+          ],
+          "max_further_drawdown_20d": -0.03924775143090764,
+          "max_gain_20d": 0.0,
+          "sample_60d": 1,
+          "return_60d": 0.09157808667211764,
+          "win_rate_60d": 1.0,
+          "median_return_60d": 0.09157808667211764,
+          "returns_60d": [
+            0.09157808667211764
+          ],
+          "max_further_drawdown_60d": -0.08830744071954222,
+          "max_gain_60d": 0.14554374488961574
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 2,
+          "index_range": [
+            479,
+            612
+          ],
+          "dates": [
+            "2025-06-17",
+            "2025-12-29"
+          ],
+          "sample_20d": 2,
+          "return_20d": 0.017444596959991454,
+          "win_rate_20d": 0.5,
+          "median_return_20d": 0.017444596959991454,
+          "returns_20d": [
+            0.035584604212055115,
+            -0.0006954102920722072
+          ],
+          "decline_20d": -0.0006954102920722072,
+          "max_bounce_20d": 0.04793028322440085,
+          "sample_60d": 2,
+          "return_60d": 0.034094800027877015,
+          "win_rate_60d": 0.0,
+          "median_return_60d": 0.034094800027877015,
+          "returns_60d": [
+            0.050108932461873534,
+            0.018080667593880495
+          ],
+          "decline_60d": 0.018080667593880495,
+          "max_bounce_60d": 0.06971677559912859
+        },
+        "by_signal": {
+          "daily_bottom": {
+            "label": "底背离后表现",
+            "side": "bottom",
+            "bearish": false,
+            "sample_size": 1,
+            "index_range": [
+              270,
+              270
+            ],
+            "dates": [
+              "2024-08-01"
+            ],
+            "sample_20d": 1,
+            "return_20d": -0.03924775143090764,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.03924775143090764,
+            "returns_20d": [
+              -0.03924775143090764
+            ],
+            "max_further_drawdown_20d": -0.03924775143090764,
+            "max_gain_20d": 0.0,
+            "sample_60d": 1,
+            "return_60d": 0.09157808667211764,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.09157808667211764,
+            "returns_60d": [
+              0.09157808667211764
+            ],
+            "max_further_drawdown_60d": -0.08830744071954222,
+            "max_gain_60d": 0.14554374488961574
+          },
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 2,
+            "index_range": [
+              479,
+              612
+            ],
+            "dates": [
+              "2025-06-17",
+              "2025-12-29"
+            ],
+            "sample_20d": 2,
+            "return_20d": 0.017444596959991454,
+            "win_rate_20d": 0.5,
+            "median_return_20d": 0.017444596959991454,
+            "returns_20d": [
+              0.035584604212055115,
+              -0.0006954102920722072
+            ],
+            "decline_20d": -0.0006954102920722072,
+            "max_bounce_20d": 0.04793028322440085,
+            "sample_60d": 2,
+            "return_60d": 0.034094800027877015,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.034094800027877015,
+            "returns_60d": [
+              0.050108932461873534,
+              0.018080667593880495
+            ],
+            "decline_60d": 0.018080667593880495,
+            "max_bounce_60d": 0.06971677559912859
+          }
+        }
+      }
+    },
+    {
+      "code": "520890",
+      "name": "港股通红利低波ETF华泰柏瑞",
+      "group": "dividend_low_vol",
+      "bars": 496,
+      "first": "2024-09-20",
+      "last": "2026-10-13",
+      "walk_forward_points": 5,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 318,
+                "date": "2026-01-14",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": 0.06332637439109257
+              },
+              {
+                "index": 318,
+                "date": "2026-01-14",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": -0.011830201809325036
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.06332637439109257,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.06332637439109257,
+            "max_drawdown_20d": -0.03266666666666651,
+            "sample_60d": 1,
+            "avg_return_60d": -0.011830201809325036,
+            "win_rate_60d": 0.0,
+            "median_return_60d": -0.011830201809325036,
+            "max_drawdown_60d": -0.08049738219895286
+          },
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 354,
+                "date": "2026-03-13",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2026-03-12），连续2日下行确认",
+                "return_20d": -0.03856562922868734
+              },
+              {
+                "index": 354,
+                "date": "2026-03-13",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2026-03-12），连续2日下行确认",
+                "return_60d": -0.07780784844384303
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.03856562922868734,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.03856562922868734,
+            "max_drawdown_20d": -0.0493910690121786,
+            "sample_60d": 1,
+            "avg_return_60d": -0.07780784844384303,
+            "win_rate_60d": 1.0,
+            "median_return_60d": -0.07780784844384303,
+            "max_drawdown_60d": -0.07780784844384303
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 1,
+        "skipped_events": 0,
+        "signals": {
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 242,
+                "date": "2025-09-18",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-07-25→2025-08-14 价格新高（1.4710→1.4740），DIF 走低（0.0282→0.0168）；pivot2 于 2025-08-21 右侧确认，2025-09-18 出现DIF下穿DEA死叉触发",
+                "return_20d": 0.033356990773598216
+              },
+              {
+                "index": 242,
+                "date": "2025-09-18",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-07-25→2025-08-14 价格新高（1.4710→1.4740），DIF 走低（0.0282→0.0168）；pivot2 于 2025-08-21 右侧确认，2025-09-18 出现DIF下穿DEA死叉触发",
+                "return_60d": 0.02058197303051812
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.033356990773598216,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.033356990773598216,
+            "max_drawdown_20d": -0.024752475247524774,
+            "sample_60d": 1,
+            "avg_return_60d": 0.02058197303051812,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.02058197303051812,
+            "max_drawdown_60d": -0.06221349050425684
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 0,
+          "index_range": null,
+          "dates": [],
+          "sample_20d": 0,
+          "return_20d": null,
+          "win_rate_20d": null,
+          "median_return_20d": null,
+          "returns_20d": [],
+          "max_further_drawdown_20d": null,
+          "max_gain_20d": null,
+          "sample_60d": 0,
+          "return_60d": null,
+          "win_rate_60d": null,
+          "median_return_60d": null,
+          "returns_60d": [],
+          "max_further_drawdown_60d": null,
+          "max_gain_60d": null
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 1,
+          "index_range": [
+            242,
+            242
+          ],
+          "dates": [
+            "2025-09-18"
+          ],
+          "sample_20d": 1,
+          "return_20d": 0.033356990773598216,
+          "win_rate_20d": 0.0,
+          "median_return_20d": 0.033356990773598216,
+          "returns_20d": [
+            0.033356990773598216
+          ],
+          "decline_20d": 0.033356990773598216,
+          "max_bounce_20d": 0.033356990773598216,
+          "sample_60d": 1,
+          "return_60d": 0.02058197303051812,
+          "win_rate_60d": 0.0,
+          "median_return_60d": 0.02058197303051812,
+          "returns_60d": [
+            0.02058197303051812
+          ],
+          "decline_60d": 0.02058197303051812,
+          "max_bounce_60d": 0.08374733853797012
+        },
+        "by_signal": {
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 1,
+            "index_range": [
+              242,
+              242
+            ],
+            "dates": [
+              "2025-09-18"
+            ],
+            "sample_20d": 1,
+            "return_20d": 0.033356990773598216,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.033356990773598216,
+            "returns_20d": [
+              0.033356990773598216
+            ],
+            "decline_20d": 0.033356990773598216,
+            "max_bounce_20d": 0.033356990773598216,
+            "sample_60d": 1,
+            "return_60d": 0.02058197303051812,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.02058197303051812,
+            "returns_60d": [
+              0.02058197303051812
+            ],
+            "decline_60d": 0.02058197303051812,
+            "max_bounce_60d": 0.08374733853797012
+          }
+        }
+      }
+    },
+    {
+      "code": "510210",
+      "name": "上证指数ETF富国",
+      "group": "broad",
+      "bars": 800,
+      "first": "2023-06-21",
+      "last": "2026-10-13",
+      "walk_forward_points": 5,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 331,
+                "date": "2024-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-04），连续2日下行确认",
+                "return_20d": -0.006053268765133124
+              },
+              {
+                "index": 331,
+                "date": "2024-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-04），连续2日下行确认",
+                "return_60d": -0.03753026634382561
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.006053268765133124,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.006053268765133124,
+            "max_drawdown_20d": -0.06272189349112423,
+            "sample_60d": 1,
+            "avg_return_60d": -0.03753026634382561,
+            "win_rate_60d": 1.0,
+            "median_return_60d": -0.03753026634382561,
+            "max_drawdown_60d": -0.08875739644970415
+          },
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 343,
+                "date": "2024-11-21",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": -0.0024390243902439046
+              },
+              {
+                "index": 343,
+                "date": "2024-11-21",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": -0.004878048780487809
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.0024390243902439046,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.0024390243902439046,
+            "max_drawdown_20d": -0.03414634146341455,
+            "sample_60d": 1,
+            "avg_return_60d": -0.004878048780487809,
+            "win_rate_60d": 0.0,
+            "median_return_60d": -0.004878048780487809,
+            "max_drawdown_60d": -0.08333333333333326
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 1,
+        "skipped_events": 0,
+        "signals": {
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 560,
+                "date": "2025-10-16",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-09-12→2025-10-09 价格新高（0.9740→0.9830），DIF 走低（0.0122→0.0061）；pivot2 于 2025-10-16 右侧确认，2025-10-16 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.028659160696008046
+              },
+              {
+                "index": 560,
+                "date": "2025-10-16",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-09-12→2025-10-09 价格新高（0.9740→0.9830），DIF 走低（0.0122→0.0061）；pivot2 于 2025-10-16 右侧确认，2025-10-16 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.06550665301944725
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.028659160696008046,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.028659160696008046,
+            "max_drawdown_20d": -0.019447287615148467,
+            "sample_60d": 1,
+            "avg_return_60d": 0.06550665301944725,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.06550665301944725,
+            "max_drawdown_60d": -0.04875621890547255
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 0,
+          "index_range": null,
+          "dates": [],
+          "sample_20d": 0,
+          "return_20d": null,
+          "win_rate_20d": null,
+          "median_return_20d": null,
+          "returns_20d": [],
+          "max_further_drawdown_20d": null,
+          "max_gain_20d": null,
+          "sample_60d": 0,
+          "return_60d": null,
+          "win_rate_60d": null,
+          "median_return_60d": null,
+          "returns_60d": [],
+          "max_further_drawdown_60d": null,
+          "max_gain_60d": null
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 1,
+          "index_range": [
+            560,
+            560
+          ],
+          "dates": [
+            "2025-10-16"
+          ],
+          "sample_20d": 1,
+          "return_20d": 0.028659160696008046,
+          "win_rate_20d": 0.0,
+          "median_return_20d": 0.028659160696008046,
+          "returns_20d": [
+            0.028659160696008046
+          ],
+          "decline_20d": 0.028659160696008046,
+          "max_bounce_20d": 0.028659160696008046,
+          "sample_60d": 1,
+          "return_60d": 0.06550665301944725,
+          "win_rate_60d": 0.0,
+          "median_return_60d": 0.06550665301944725,
+          "returns_60d": [
+            0.06550665301944725
+          ],
+          "decline_60d": 0.06550665301944725,
+          "max_bounce_60d": 0.06550665301944725
+        },
+        "by_signal": {
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 1,
+            "index_range": [
+              560,
+              560
+            ],
+            "dates": [
+              "2025-10-16"
+            ],
+            "sample_20d": 1,
+            "return_20d": 0.028659160696008046,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.028659160696008046,
+            "returns_20d": [
+              0.028659160696008046
+            ],
+            "decline_20d": 0.028659160696008046,
+            "max_bounce_20d": 0.028659160696008046,
+            "sample_60d": 1,
+            "return_60d": 0.06550665301944725,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.06550665301944725,
+            "returns_60d": [
+              0.06550665301944725
+            ],
+            "decline_60d": 0.06550665301944725,
+            "max_bounce_60d": 0.06550665301944725
+          }
+        }
+      }
+    },
+    {
+      "code": "159903",
+      "name": "深成ETF南方",
+      "group": "broad",
+      "bars": 800,
+      "first": "2023-06-21",
+      "last": "2026-10-13",
+      "walk_forward_points": 4,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 345,
+                "date": "2024-11-25",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2024-11-22），连续2日下行确认",
+                "return_20d": 0.012799999999999923
+              },
+              {
+                "index": 345,
+                "date": "2024-11-25",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2024-11-22），连续2日下行确认",
+                "return_60d": 0.04960000000000009
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.012799999999999923,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.012799999999999923,
+            "max_drawdown_20d": -0.034324942791762014,
+            "sample_60d": 1,
+            "avg_return_60d": 0.04960000000000009,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.04960000000000009,
+            "max_drawdown_60d": -0.10526315789473684
+          },
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 355,
+                "date": "2024-12-09",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": -0.06759906759906753
+              },
+              {
+                "index": 355,
+                "date": "2024-12-09",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": 0.00932400932400923
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.06759906759906753,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.06759906759906753,
+            "max_drawdown_20d": -0.09458428680396636,
+            "sample_60d": 1,
+            "avg_return_60d": 0.00932400932400923,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.00932400932400923,
+            "max_drawdown_60d": -0.10526315789473673
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 6,
+        "skipped_events": 0,
+        "signals": {
+          "daily_bottom": {
+            "name": "daily_bottom",
+            "label": "底背离",
+            "side": "divergence_bottom",
+            "bearish": false,
+            "total": 3,
+            "sample_size": 3,
+            "events": [
+              {
+                "index": 128,
+                "date": "2023-12-28",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2023-10-24→2023-12-21 价格新低（1.1080→1.0770），DIF 抬升（-0.0243→-0.0183）；pivot2 于 2023-12-28 右侧确认，2023-12-28 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.06995515695067267
+              },
+              {
+                "index": 292,
+                "date": "2024-09-02",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-09→2024-08-26 价格新低（1.0160→0.9610），DIF 抬升（-0.0202→-0.0160）；pivot2 于 2024-09-02 右侧确认，2024-09-02 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.3003064351378957
+              },
+              {
+                "index": 307,
+                "date": "2024-09-25",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-08-26→2024-09-18 价格新低（0.9610→0.9480），DIF 抬升（-0.0160→-0.0126）；pivot2 于 2024-09-25 右侧确认，2024-09-25 出现DIF上穿DEA金叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.23287671232876717
+              },
+              {
+                "index": 128,
+                "date": "2023-12-28",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2023-10-24→2023-12-21 价格新低（1.1080→1.0770），DIF 抬升（-0.0243→-0.0183）；pivot2 于 2023-12-28 右侧确认，2023-12-28 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.019730941704035887
+              },
+              {
+                "index": 292,
+                "date": "2024-09-02",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-09→2024-08-26 价格新低（1.0160→0.9610），DIF 抬升（-0.0202→-0.0160）；pivot2 于 2024-09-02 右侧确认，2024-09-02 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.2972420837589378
+              },
+              {
+                "index": 307,
+                "date": "2024-09-25",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-08-26→2024-09-18 价格新低（0.9610→0.9480），DIF 抬升（-0.0160→-0.0126）；pivot2 于 2024-09-25 右侧确认，2024-09-25 出现DIF上穿DEA金叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.24657534246575352
+              }
+            ],
+            "sample_20d": 3,
+            "avg_return_20d": 0.15440933017199673,
+            "win_rate_20d": 0.6666666666666666,
+            "median_return_20d": 0.23287671232876717,
+            "max_drawdown_20d": -0.1408959537572254,
+            "sample_60d": 3,
+            "avg_return_60d": 0.1878494559762424,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.24657534246575352,
+            "max_drawdown_60d": -0.1574733096085411
+          },
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 3,
+            "sample_size": 3,
+            "events": [
+              {
+                "index": 341,
+                "date": "2024-11-19",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-10-28→2024-11-12 价格新高（1.2920→1.3840），DIF 走低（0.0592→0.0545）；pivot2 于 2024-11-19 右侧确认，2024-11-19 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.017080745341614967
+              },
+              {
+                "index": 560,
+                "date": "2025-10-16",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-09-02→2025-10-09 价格新高（1.5590→1.6740），DIF 走低（0.0541→0.0458）；pivot2 于 2025-10-16 右侧确认，2025-10-16 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.0309148264984227
+              },
+              {
+                "index": 729,
+                "date": "2026-06-29",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-05-27→2026-06-22 价格新高（1.9480→2.0000），DIF 走低（0.0346→0.0203）；pivot2 于 2026-06-29 右侧确认，2026-06-29 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.10316226023846553
+              },
+              {
+                "index": 341,
+                "date": "2024-11-19",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-10-28→2024-11-12 价格新高（1.2920→1.3840），DIF 走低（0.0592→0.0545）；pivot2 于 2024-11-19 右侧确认，2024-11-19 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.0023291925465838137
+              },
+              {
+                "index": 560,
+                "date": "2025-10-16",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-09-02→2025-10-09 价格新高（1.5590→1.6740），DIF 走低（0.0541→0.0458）；pivot2 于 2025-10-16 右侧确认，2025-10-16 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.10473186119873823
+              },
+              {
+                "index": 729,
+                "date": "2026-06-29",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-05-27→2026-06-22 价格新高（1.9480→2.0000），DIF 走低（0.0346→0.0203）；pivot2 于 2026-06-29 右侧确认，2026-06-29 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": -0.128564022809746
+              }
+            ],
+            "sample_20d": 3,
+            "avg_return_20d": -0.029776059693885932,
+            "win_rate_20d": 0.6666666666666666,
+            "median_return_20d": -0.017080745341614967,
+            "max_drawdown_20d": -0.1577350859453993,
+            "sample_60d": 3,
+            "avg_return_60d": -0.007167656354807983,
+            "win_rate_60d": 0.3333333333333333,
+            "median_return_60d": 0.0023291925465838137,
+            "max_drawdown_60d": -0.1769464105156724
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 3,
+          "index_range": [
+            128,
+            307
+          ],
+          "dates": [
+            "2023-12-28",
+            "2024-09-02",
+            "2024-09-25"
+          ],
+          "sample_20d": 3,
+          "return_20d": 0.15440933017199673,
+          "win_rate_20d": 0.6666666666666666,
+          "median_return_20d": 0.23287671232876717,
+          "returns_20d": [
+            -0.06995515695067267,
+            0.3003064351378957,
+            0.23287671232876717
+          ],
+          "max_further_drawdown_20d": -0.0914798206278028,
+          "max_gain_20d": 0.4136874361593461,
+          "sample_60d": 3,
+          "return_60d": 0.1878494559762424,
+          "win_rate_60d": 1.0,
+          "median_return_60d": 0.24657534246575352,
+          "returns_60d": [
+            0.019730941704035887,
+            0.2972420837589378,
+            0.24657534246575352
+          ],
+          "max_further_drawdown_60d": -0.15067264573991035,
+          "max_gain_60d": 0.4136874361593461
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 3,
+          "index_range": [
+            341,
+            729
+          ],
+          "dates": [
+            "2024-11-19",
+            "2025-10-16",
+            "2026-06-29"
+          ],
+          "sample_20d": 3,
+          "return_20d": -0.029776059693885932,
+          "win_rate_20d": 0.6666666666666666,
+          "median_return_20d": -0.017080745341614967,
+          "returns_20d": [
+            -0.017080745341614967,
+            0.0309148264984227,
+            -0.10316226023846553
+          ],
+          "decline_20d": -0.10316226023846553,
+          "max_bounce_20d": 0.04605678233438493,
+          "sample_60d": 3,
+          "return_60d": -0.007167656354807983,
+          "win_rate_60d": 0.3333333333333333,
+          "median_return_60d": 0.0023291925465838137,
+          "returns_60d": [
+            0.0023291925465838137,
+            0.10473186119873823,
+            -0.128564022809746
+          ],
+          "decline_60d": -0.128564022809746,
+          "max_bounce_60d": 0.10473186119873823
+        },
+        "by_signal": {
+          "daily_bottom": {
+            "label": "底背离后表现",
+            "side": "bottom",
+            "bearish": false,
+            "sample_size": 3,
+            "index_range": [
+              128,
+              307
+            ],
+            "dates": [
+              "2023-12-28",
+              "2024-09-02",
+              "2024-09-25"
+            ],
+            "sample_20d": 3,
+            "return_20d": 0.15440933017199673,
+            "win_rate_20d": 0.6666666666666666,
+            "median_return_20d": 0.23287671232876717,
+            "returns_20d": [
+              -0.06995515695067267,
+              0.3003064351378957,
+              0.23287671232876717
+            ],
+            "max_further_drawdown_20d": -0.0914798206278028,
+            "max_gain_20d": 0.4136874361593461,
+            "sample_60d": 3,
+            "return_60d": 0.1878494559762424,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.24657534246575352,
+            "returns_60d": [
+              0.019730941704035887,
+              0.2972420837589378,
+              0.24657534246575352
+            ],
+            "max_further_drawdown_60d": -0.15067264573991035,
+            "max_gain_60d": 0.4136874361593461
+          },
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 3,
+            "index_range": [
+              341,
+              729
+            ],
+            "dates": [
+              "2024-11-19",
+              "2025-10-16",
+              "2026-06-29"
+            ],
+            "sample_20d": 3,
+            "return_20d": -0.029776059693885932,
+            "win_rate_20d": 0.6666666666666666,
+            "median_return_20d": -0.017080745341614967,
+            "returns_20d": [
+              -0.017080745341614967,
+              0.0309148264984227,
+              -0.10316226023846553
+            ],
+            "decline_20d": -0.10316226023846553,
+            "max_bounce_20d": 0.04605678233438493,
+            "sample_60d": 3,
+            "return_60d": -0.007167656354807983,
+            "win_rate_60d": 0.3333333333333333,
+            "median_return_60d": 0.0023291925465838137,
+            "returns_60d": [
+              0.0023291925465838137,
+              0.10473186119873823,
+              -0.128564022809746
+            ],
+            "decline_60d": -0.128564022809746,
+            "max_bounce_60d": 0.10473186119873823
+          }
+        }
+      }
+    },
+    {
+      "code": "510300",
+      "name": "沪深300ETF华泰柏瑞",
+      "group": "broad",
+      "bars": 800,
+      "first": "2023-06-21",
+      "last": "2026-10-13",
+      "walk_forward_points": 5,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 331,
+                "date": "2024-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-04），连续2日下行确认",
+                "return_20d": -0.025980641874681742
+              },
+              {
+                "index": 331,
+                "date": "2024-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-04），连续2日下行确认",
+                "return_60d": -0.05221599592460524
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.025980641874681742,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.025980641874681742,
+            "max_drawdown_20d": -0.08050532573693336,
+            "sample_60d": 1,
+            "avg_return_60d": -0.05221599592460524,
+            "win_rate_60d": 1.0,
+            "median_return_60d": -0.05221599592460524,
+            "max_drawdown_60d": -0.10899182561307919
+          },
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 355,
+                "date": "2024-12-09",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": -0.0452771272443403
+              },
+              {
+                "index": 355,
+                "date": "2024-12-09",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": -0.007546187874056698
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.0452771272443403,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.0452771272443403,
+            "max_drawdown_20d": -0.0675883256528419,
+            "sample_60d": 1,
+            "avg_return_60d": -0.007546187874056698,
+            "win_rate_60d": 0.0,
+            "median_return_60d": -0.007546187874056698,
+            "max_drawdown_60d": -0.07910906298003073
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 6,
+        "skipped_events": 0,
+        "signals": {
+          "daily_bottom": {
+            "name": "daily_bottom",
+            "label": "底背离",
+            "side": "divergence_bottom",
+            "bearish": false,
+            "total": 2,
+            "sample_size": 2,
+            "events": [
+              {
+                "index": 147,
+                "date": "2024-01-25",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2023-12-21→2024-01-18 价格新低（3.0720→2.9550），DIF 抬升（-0.0615→-0.0417）；pivot2 于 2024-01-25 右侧确认，2024-01-25 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.062419974391805244
+              },
+              {
+                "index": 158,
+                "date": "2024-02-19",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-01-18→2024-02-02 价格新低（2.9550→2.8910），DIF 抬升（-0.0417→-0.0341）；pivot2 于 2024-02-19 右侧确认，2024-02-19 出现DIF上穿DEA金叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.0638766519823788
+              },
+              {
+                "index": 147,
+                "date": "2024-01-25",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2023-12-21→2024-01-18 价格新低（3.0720→2.9550），DIF 抬升（-0.0615→-0.0417）；pivot2 于 2024-01-25 右侧确认，2024-01-25 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.08418693982074266
+              },
+              {
+                "index": 158,
+                "date": "2024-02-19",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-01-18→2024-02-02 价格新低（2.9550→2.8910），DIF 抬升（-0.0417→-0.0341）；pivot2 于 2024-02-19 右侧确认，2024-02-19 出现DIF上穿DEA金叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.09282567652611706
+              }
+            ],
+            "sample_20d": 2,
+            "avg_return_20d": 0.06314831318709202,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.06314831318709202,
+            "max_drawdown_20d": -0.04705505761843798,
+            "sample_60d": 2,
+            "avg_return_60d": 0.08850630817342986,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.08850630817342986,
+            "max_drawdown_60d": -0.04705505761843798
+          },
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 4,
+            "sample_size": 4,
+            "events": [
+              {
+                "index": 339,
+                "date": "2024-11-15",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-10-18→2024-11-08 价格新高（3.9070→4.0790），DIF 走低（0.1624→0.1145）；pivot2 于 2024-11-15 右侧确认，2024-11-15 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.009105098855358928
+              },
+              {
+                "index": 423,
+                "date": "2025-03-24",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-02-24→2025-03-17 价格新高（3.8780→3.9120），DIF 走低（0.0303→0.0214）；pivot2 于 2025-03-24 右侧确认，2025-03-24 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.03904612159329146
+              },
+              {
+                "index": 560,
+                "date": "2025-10-16",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-09-02→2025-10-09 价格新高（4.5200→4.7130），DIF 走低（0.1174→0.0819）；pivot2 于 2025-10-16 右侧确认，2025-10-16 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.019791213571118016
+              },
+              {
+                "index": 575,
+                "date": "2025-11-06",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-10-09→2025-10-30 价格新高（4.7130→4.7510），DIF 走低（0.0819→0.0614）；pivot2 于 2025-11-06 右侧确认，2025-11-06 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.03161042289619831
+              },
+              {
+                "index": 339,
+                "date": "2024-11-15",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-10-18→2024-11-08 价格新高（3.9070→4.0790），DIF 走低（0.1624→0.1145）；pivot2 于 2024-11-15 右侧确认，2024-11-15 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": -0.011186264308012395
+              },
+              {
+                "index": 423,
+                "date": "2025-03-24",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-02-24→2025-03-17 价格新高（3.8780→3.9120），DIF 走低（0.0303→0.0214）；pivot2 于 2025-03-24 右侧确认，2025-03-24 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": -0.012578616352201255
+              },
+              {
+                "index": 560,
+                "date": "2025-10-16",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-09-02→2025-10-09 价格新高（4.5200→4.7130），DIF 走低（0.1174→0.0819）；pivot2 于 2025-10-16 右侧确认，2025-10-16 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.04175728577642457
+              },
+              {
+                "index": 575,
+                "date": "2025-11-06",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-10-09→2025-10-30 价格新高（4.7130→4.7510），DIF 走低（0.0819→0.0614）；pivot2 于 2025-11-06 右侧确认，2025-11-06 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": -0.01751388295600187
+              }
+            ],
+            "sample_20d": 4,
+            "avg_return_20d": -0.01499260744343267,
+            "win_rate_20d": 0.75,
+            "median_return_20d": -0.02035776087577862,
+            "max_drawdown_20d": -0.08748035620743844,
+            "sample_60d": 4,
+            "avg_return_60d": 0.00011963054005226237,
+            "win_rate_60d": 0.75,
+            "median_return_60d": -0.011882440330106825,
+            "max_drawdown_60d": -0.08748035620743844
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 2,
+          "index_range": [
+            147,
+            158
+          ],
+          "dates": [
+            "2024-01-25",
+            "2024-02-19"
+          ],
+          "sample_20d": 2,
+          "return_20d": 0.06314831318709202,
+          "win_rate_20d": 1.0,
+          "median_return_20d": 0.06314831318709202,
+          "returns_20d": [
+            0.062419974391805244,
+            0.0638766519823788
+          ],
+          "max_further_drawdown_20d": -0.04705505761843798,
+          "max_gain_20d": 0.0638766519823788,
+          "sample_60d": 2,
+          "return_60d": 0.08850630817342986,
+          "win_rate_60d": 1.0,
+          "median_return_60d": 0.08850630817342986,
+          "returns_60d": [
+            0.08418693982074266,
+            0.09282567652611706
+          ],
+          "max_further_drawdown_60d": -0.04705505761843798,
+          "max_gain_60d": 0.09282567652611706
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 4,
+          "index_range": [
+            339,
+            575
+          ],
+          "dates": [
+            "2024-11-15",
+            "2025-03-24",
+            "2025-10-16",
+            "2025-11-06"
+          ],
+          "sample_20d": 4,
+          "return_20d": -0.01499260744343267,
+          "win_rate_20d": 0.75,
+          "median_return_20d": -0.02035776087577862,
+          "returns_20d": [
+            -0.009105098855358928,
+            -0.03904612159329146,
+            0.019791213571118016,
+            -0.03161042289619831
+          ],
+          "decline_20d": -0.03904612159329146,
+          "max_bounce_20d": 0.03066550674206181,
+          "sample_60d": 4,
+          "return_60d": 0.00011963054005226237,
+          "win_rate_60d": 0.75,
+          "median_return_60d": -0.011882440330106825,
+          "returns_60d": [
+            -0.011186264308012395,
+            -0.012578616352201255,
+            0.04175728577642457,
+            -0.01751388295600187
+          ],
+          "decline_60d": -0.01751388295600187,
+          "max_bounce_60d": 0.04306220095693791
+        },
+        "by_signal": {
+          "daily_bottom": {
+            "label": "底背离后表现",
+            "side": "bottom",
+            "bearish": false,
+            "sample_size": 2,
+            "index_range": [
+              147,
+              158
+            ],
+            "dates": [
+              "2024-01-25",
+              "2024-02-19"
+            ],
+            "sample_20d": 2,
+            "return_20d": 0.06314831318709202,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.06314831318709202,
+            "returns_20d": [
+              0.062419974391805244,
+              0.0638766519823788
+            ],
+            "max_further_drawdown_20d": -0.04705505761843798,
+            "max_gain_20d": 0.0638766519823788,
+            "sample_60d": 2,
+            "return_60d": 0.08850630817342986,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.08850630817342986,
+            "returns_60d": [
+              0.08418693982074266,
+              0.09282567652611706
+            ],
+            "max_further_drawdown_60d": -0.04705505761843798,
+            "max_gain_60d": 0.09282567652611706
+          },
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 4,
+            "index_range": [
+              339,
+              575
+            ],
+            "dates": [
+              "2024-11-15",
+              "2025-03-24",
+              "2025-10-16",
+              "2025-11-06"
+            ],
+            "sample_20d": 4,
+            "return_20d": -0.01499260744343267,
+            "win_rate_20d": 0.75,
+            "median_return_20d": -0.02035776087577862,
+            "returns_20d": [
+              -0.009105098855358928,
+              -0.03904612159329146,
+              0.019791213571118016,
+              -0.03161042289619831
+            ],
+            "decline_20d": -0.03904612159329146,
+            "max_bounce_20d": 0.03066550674206181,
+            "sample_60d": 4,
+            "return_60d": 0.00011963054005226237,
+            "win_rate_60d": 0.75,
+            "median_return_60d": -0.011882440330106825,
+            "returns_60d": [
+              -0.011186264308012395,
+              -0.012578616352201255,
+              0.04175728577642457,
+              -0.01751388295600187
+            ],
+            "decline_60d": -0.01751388295600187,
+            "max_bounce_60d": 0.04306220095693791
+          }
+        }
+      }
+    },
+    {
+      "code": "510500",
+      "name": "中证500ETF南方",
+      "group": "broad",
+      "bars": 800,
+      "first": "2023-06-21",
+      "last": "2026-10-13",
+      "walk_forward_points": 4,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 345,
+                "date": "2024-11-25",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2024-11-22），连续2日下行确认",
+                "return_20d": 0.01629549158066279
+              },
+              {
+                "index": 345,
+                "date": "2024-11-25",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2024-11-22），连续2日下行确认",
+                "return_60d": 0.05630997646206781
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.01629549158066279,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.01629549158066279,
+            "max_drawdown_20d": -0.047837150127226336,
+            "sample_60d": 1,
+            "avg_return_60d": 0.05630997646206781,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.05630997646206781,
+            "max_drawdown_60d": -0.1251908396946564
+          },
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 355,
+                "date": "2024-12-09",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": -0.08273819892004874
+              },
+              {
+                "index": 355,
+                "date": "2024-12-09",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": 0.015328340010451136
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.08273819892004874,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.08273819892004874,
+            "max_drawdown_20d": -0.11653944020356233,
+            "sample_60d": 1,
+            "avg_return_60d": 0.015328340010451136,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.015328340010451136,
+            "max_drawdown_60d": -0.1251908396946565
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 7,
+        "skipped_events": 0,
+        "signals": {
+          "daily_bottom": {
+            "name": "daily_bottom",
+            "label": "底背离",
+            "side": "divergence_bottom",
+            "bearish": false,
+            "total": 4,
+            "sample_size": 4,
+            "events": [
+              {
+                "index": 132,
+                "date": "2024-01-04",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2023-10-23→2023-12-27 价格新低（4.9680→4.9320），DIF 抬升（-0.0878→-0.0750）；pivot2 于 2024-01-04 右侧确认，2024-01-04 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.13466482104014232
+              },
+              {
+                "index": 270,
+                "date": "2024-08-01",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-09→2024-07-25 价格新低（4.5110→4.4060），DIF 抬升（-0.1064→-0.0913）；pivot2 于 2024-08-01 右侧确认，2024-08-01 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.06439066551426098
+              },
+              {
+                "index": 295,
+                "date": "2024-09-05",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-25→2024-08-29 价格新低（4.4060→4.2460），DIF 抬升（-0.0913→-0.0811）；pivot2 于 2024-09-05 右侧确认，2024-09-05 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.2327921335467642
+              },
+              {
+                "index": 307,
+                "date": "2024-09-25",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-08-29→2024-09-18 价格新低（4.2460→4.1610），DIF 抬升（-0.0811→-0.0602）；pivot2 于 2024-09-25 右侧确认，2024-09-25 出现DIF上穿DEA金叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.2485036577255597
+              },
+              {
+                "index": 132,
+                "date": "2024-01-04",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2023-10-23→2023-12-27 价格新低（4.9680→4.9320），DIF 抬升（-0.0878→-0.0750）；pivot2 于 2024-01-04 右侧确认，2024-01-04 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": -0.004350405378683031
+              },
+              {
+                "index": 270,
+                "date": "2024-08-01",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-09→2024-07-25 价格新低（4.5110→4.4060），DIF 抬升（-0.1064→-0.0913）；pivot2 于 2024-08-01 右侧确认，2024-08-01 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.23833189282627476
+              },
+              {
+                "index": 295,
+                "date": "2024-09-05",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-25→2024-08-29 价格新低（4.4060→4.2460），DIF 抬升（-0.0913→-0.0811）；pivot2 于 2024-09-05 右侧确认，2024-09-05 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.312828721701349
+              },
+              {
+                "index": 307,
+                "date": "2024-09-25",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-08-29→2024-09-18 价格新低（4.2460→4.1610），DIF 抬升（-0.0811→-0.0602）；pivot2 于 2024-09-25 右侧确认，2024-09-25 出现DIF上穿DEA金叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.24806029705165145
+              }
+            ],
+            "sample_20d": 4,
+            "avg_return_20d": 0.07056007617948015,
+            "win_rate_20d": 0.5,
+            "median_return_20d": 0.08420073401625161,
+            "max_drawdown_20d": -0.13466482104014232,
+            "sample_60d": 4,
+            "avg_return_60d": 0.19871762655014805,
+            "win_rate_60d": 0.75,
+            "median_return_60d": 0.2431960949389631,
+            "max_drawdown_60d": -0.180146331817283
+          },
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 3,
+            "sample_size": 3,
+            "events": [
+              {
+                "index": 210,
+                "date": "2024-05-08",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-04-01→2024-04-18 价格新高（5.1040→5.1110），DIF 走低（0.0208→0.0017）；pivot2 于 2024-04-25 右侧确认，2024-05-08 出现MACD柱由缩转向触发",
+                "return_20d": -0.02872113332039583
+              },
+              {
+                "index": 560,
+                "date": "2025-10-16",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-09-01→2025-10-09 价格新高（6.9990→7.4670），DIF 走低（0.2297→0.1807）；pivot2 于 2025-10-16 右侧确认，2025-10-16 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.018105263157894624
+              },
+              {
+                "index": 736,
+                "date": "2026-07-08",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-05-14→2026-07-01 价格新高（8.9000→9.1560），DIF 走低（0.2100→0.1708）；pivot2 于 2026-07-08 右侧确认，2026-07-08 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.06986431801951898
+              },
+              {
+                "index": 210,
+                "date": "2024-05-08",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-04-01→2024-04-18 价格新高（5.1040→5.1110），DIF 走低（0.0208→0.0017）；pivot2 于 2024-04-25 右侧确认，2024-05-08 出现MACD柱由缩转向触发",
+                "return_60d": -0.10188239860275561
+              },
+              {
+                "index": 560,
+                "date": "2025-10-16",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-09-01→2025-10-09 价格新高（6.9990→7.4670），DIF 走低（0.2297→0.1807）；pivot2 于 2025-10-16 右侧确认，2025-10-16 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.15157894736842104
+              },
+              {
+                "index": 736,
+                "date": "2026-07-08",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-05-14→2026-07-01 价格新高（8.9000→9.1560），DIF 走低（0.2100→0.1708）；pivot2 于 2026-07-08 右侧确认，2026-07-08 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": -0.1336586527017376
+              }
+            ],
+            "sample_20d": 3,
+            "avg_return_20d": -0.026826729394006727,
+            "win_rate_20d": 0.6666666666666666,
+            "median_return_20d": -0.02872113332039583,
+            "max_drawdown_20d": -0.15239745811669547,
+            "sample_60d": 3,
+            "avg_return_60d": -0.027987367978690725,
+            "win_rate_60d": 0.6666666666666666,
+            "median_return_60d": -0.10188239860275561,
+            "max_drawdown_60d": -0.1589832466782206
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 4,
+          "index_range": [
+            132,
+            307
+          ],
+          "dates": [
+            "2024-01-04",
+            "2024-08-01",
+            "2024-09-05",
+            "2024-09-25"
+          ],
+          "sample_20d": 4,
+          "return_20d": 0.07056007617948015,
+          "win_rate_20d": 0.5,
+          "median_return_20d": 0.08420073401625161,
+          "returns_20d": [
+            -0.13466482104014232,
+            -0.06439066551426098,
+            0.2327921335467642,
+            0.2485036577255597
+          ],
+          "max_further_drawdown_20d": -0.13466482104014232,
+          "max_gain_20d": 0.3592499428310083,
+          "sample_60d": 4,
+          "return_60d": 0.19871762655014805,
+          "win_rate_60d": 0.75,
+          "median_return_60d": 0.2431960949389631,
+          "returns_60d": [
+            -0.004350405378683031,
+            0.23833189282627476,
+            0.312828721701349,
+            0.24806029705165145
+          ],
+          "max_further_drawdown_60d": -0.180146331817283,
+          "max_gain_60d": 0.40178367253601643
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 3,
+          "index_range": [
+            210,
+            736
+          ],
+          "dates": [
+            "2024-05-08",
+            "2025-10-16",
+            "2026-07-08"
+          ],
+          "sample_20d": 3,
+          "return_20d": -0.026826729394006727,
+          "win_rate_20d": 0.6666666666666666,
+          "median_return_20d": -0.02872113332039583,
+          "returns_20d": [
+            -0.02872113332039583,
+            0.018105263157894624,
+            -0.06986431801951898
+          ],
+          "decline_20d": -0.06986431801951898,
+          "max_bounce_20d": 0.03621052631578947,
+          "sample_60d": 3,
+          "return_60d": -0.027987367978690725,
+          "win_rate_60d": 0.6666666666666666,
+          "median_return_60d": -0.10188239860275561,
+          "returns_60d": [
+            -0.10188239860275561,
+            0.15157894736842104,
+            -0.1336586527017376
+          ],
+          "decline_60d": -0.1336586527017376,
+          "max_bounce_60d": 0.15157894736842104
+        },
+        "by_signal": {
+          "daily_bottom": {
+            "label": "底背离后表现",
+            "side": "bottom",
+            "bearish": false,
+            "sample_size": 4,
+            "index_range": [
+              132,
+              307
+            ],
+            "dates": [
+              "2024-01-04",
+              "2024-08-01",
+              "2024-09-05",
+              "2024-09-25"
+            ],
+            "sample_20d": 4,
+            "return_20d": 0.07056007617948015,
+            "win_rate_20d": 0.5,
+            "median_return_20d": 0.08420073401625161,
+            "returns_20d": [
+              -0.13466482104014232,
+              -0.06439066551426098,
+              0.2327921335467642,
+              0.2485036577255597
+            ],
+            "max_further_drawdown_20d": -0.13466482104014232,
+            "max_gain_20d": 0.3592499428310083,
+            "sample_60d": 4,
+            "return_60d": 0.19871762655014805,
+            "win_rate_60d": 0.75,
+            "median_return_60d": 0.2431960949389631,
+            "returns_60d": [
+              -0.004350405378683031,
+              0.23833189282627476,
+              0.312828721701349,
+              0.24806029705165145
+            ],
+            "max_further_drawdown_60d": -0.180146331817283,
+            "max_gain_60d": 0.40178367253601643
+          },
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 3,
+            "index_range": [
+              210,
+              736
+            ],
+            "dates": [
+              "2024-05-08",
+              "2025-10-16",
+              "2026-07-08"
+            ],
+            "sample_20d": 3,
+            "return_20d": -0.026826729394006727,
+            "win_rate_20d": 0.6666666666666666,
+            "median_return_20d": -0.02872113332039583,
+            "returns_20d": [
+              -0.02872113332039583,
+              0.018105263157894624,
+              -0.06986431801951898
+            ],
+            "decline_20d": -0.06986431801951898,
+            "max_bounce_20d": 0.03621052631578947,
+            "sample_60d": 3,
+            "return_60d": -0.027987367978690725,
+            "win_rate_60d": 0.6666666666666666,
+            "median_return_60d": -0.10188239860275561,
+            "returns_60d": [
+              -0.10188239860275561,
+              0.15157894736842104,
+              -0.1336586527017376
+            ],
+            "decline_60d": -0.1336586527017376,
+            "max_bounce_60d": 0.15157894736842104
+          }
+        }
+      }
+    },
+    {
+      "code": "512100",
+      "name": "中证1000ETF南方",
+      "group": "broad",
+      "bars": 800,
+      "first": "2023-06-21",
+      "last": "2026-10-13",
+      "walk_forward_points": 5,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 343,
+                "date": "2024-11-21",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": -0.007707910750506919
+              },
+              {
+                "index": 343,
+                "date": "2024-11-21",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": 0.032048681541582136
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.007707910750506919,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.007707910750506919,
+            "max_drawdown_20d": -0.05470887065259877,
+            "sample_60d": 1,
+            "avg_return_60d": 0.032048681541582136,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.032048681541582136,
+            "max_drawdown_60d": -0.14927706135209073
+          },
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 346,
+                "date": "2024-11-26",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2024-11-25），连续2日下行确认",
+                "return_20d": 0.03321976149914829
+              },
+              {
+                "index": 346,
+                "date": "2024-11-26",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2024-11-25），连续2日下行确认",
+                "return_60d": 0.08986371379897795
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.03321976149914829,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.03321976149914829,
+            "max_drawdown_20d": -0.06252442360296995,
+            "sample_60d": 1,
+            "avg_return_60d": 0.08986371379897795,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.08986371379897795,
+            "max_drawdown_60d": -0.14927706135209073
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 5,
+        "skipped_events": 0,
+        "signals": {
+          "daily_bottom": {
+            "name": "daily_bottom",
+            "label": "底背离",
+            "side": "divergence_bottom",
+            "bearish": false,
+            "total": 3,
+            "sample_size": 2,
+            "events": [
+              {
+                "index": 294,
+                "date": "2024-09-04",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-25→2024-08-28 价格新低（1.7870→1.7280），DIF 抬升（-0.0387→-0.0345）；pivot2 于 2024-09-04 右侧确认，2024-09-04 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.1985335589396504
+              },
+              {
+                "index": 307,
+                "date": "2024-09-25",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-08-28→2024-09-18 价格新低（1.7280→1.6870），DIF 抬升（-0.0345→-0.0253）；pivot2 于 2024-09-25 右侧确认，2024-09-25 出现DIF上穿DEA金叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.2966611932129175
+              },
+              {
+                "index": 788,
+                "date": "2026-09-18",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2026-08-25→2026-09-11 价格新低（2.9810→2.9540），DIF 抬升（-0.0072→-0.0069）；pivot2 于 2026-09-18 右侧确认，2026-09-18 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": null
+              },
+              {
+                "index": 294,
+                "date": "2024-09-04",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-25→2024-08-28 价格新低（1.7870→1.7280），DIF 抬升（-0.0387→-0.0345）；pivot2 于 2024-09-04 右侧确认，2024-09-04 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.41116751269035534
+              },
+              {
+                "index": 307,
+                "date": "2024-09-25",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-08-28→2024-09-18 价格新低（1.7280→1.6870），DIF 抬升（-0.0345→-0.0253）；pivot2 于 2024-09-25 右侧确认，2024-09-25 出现DIF上穿DEA金叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.31417624521072796
+              },
+              {
+                "index": 788,
+                "date": "2026-09-18",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2026-08-25→2026-09-11 价格新低（2.9810→2.9540），DIF 抬升（-0.0072→-0.0069）；pivot2 于 2026-09-18 右侧确认，2026-09-18 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": null
+              }
+            ],
+            "sample_20d": 2,
+            "avg_return_20d": 0.24759737607628396,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.24759737607628396,
+            "max_drawdown_20d": -0.13300693594451252,
+            "sample_60d": 2,
+            "avg_return_60d": 0.36267187895054165,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.36267187895054165,
+            "max_drawdown_60d": -0.13300693594451252
+          },
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 2,
+            "sample_size": 2,
+            "events": [
+              {
+                "index": 573,
+                "date": "2025-11-04",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-08-27→2025-09-18 价格新高（3.0160→3.0580），DIF 走低（0.0889→0.0485）；pivot2 于 2025-09-25 右侧确认，2025-11-04 出现MACD柱由缩转向触发",
+                "return_20d": -0.015503875968992387
+              },
+              {
+                "index": 653,
+                "date": "2026-03-06",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-01-26→2026-02-27 价格新高（3.4240→3.4320），DIF 走低（0.0918→0.0452）；pivot2 于 2026-03-06 右侧确认，2026-03-06 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.08484848484848484
+              },
+              {
+                "index": 573,
+                "date": "2025-11-04",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-08-27→2025-09-18 价格新高（3.0160→3.0580），DIF 走低（0.0889→0.0485）；pivot2 于 2025-09-25 右侧确认，2025-11-04 出现MACD柱由缩转向触发",
+                "return_60d": 0.12571621166161107
+              },
+              {
+                "index": 653,
+                "date": "2026-03-06",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-01-26→2026-02-27 价格新高（3.4240→3.4320），DIF 走低（0.0918→0.0452）；pivot2 于 2026-03-06 右侧确认，2026-03-06 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.025757575757575646
+              }
+            ],
+            "sample_20d": 2,
+            "avg_return_20d": -0.05017618040873861,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.05017618040873861,
+            "max_drawdown_20d": -0.1132695756126717,
+            "sample_60d": 2,
+            "avg_return_60d": 0.07573689370959336,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.07573689370959336,
+            "max_drawdown_60d": -0.1132695756126717
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 3,
+          "index_range": [
+            294,
+            788
+          ],
+          "dates": [
+            "2024-09-04",
+            "2024-09-25",
+            "2026-09-18"
+          ],
+          "sample_20d": 2,
+          "return_20d": 0.24759737607628396,
+          "win_rate_20d": 1.0,
+          "median_return_20d": 0.24759737607628396,
+          "returns_20d": [
+            0.1985335589396504,
+            0.2966611932129175
+          ],
+          "max_further_drawdown_20d": -0.03496897913141561,
+          "max_gain_20d": 0.38240270727580383,
+          "sample_60d": 2,
+          "return_60d": 0.36267187895054165,
+          "win_rate_60d": 1.0,
+          "median_return_60d": 0.36267187895054165,
+          "returns_60d": [
+            0.41116751269035534,
+            0.31417624521072796
+          ],
+          "max_further_drawdown_60d": -0.03496897913141561,
+          "max_gain_60d": 0.46080090242526794
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 2,
+          "index_range": [
+            573,
+            653
+          ],
+          "dates": [
+            "2025-11-04",
+            "2026-03-06"
+          ],
+          "sample_20d": 2,
+          "return_20d": -0.05017618040873861,
+          "win_rate_20d": 1.0,
+          "median_return_20d": -0.05017618040873861,
+          "returns_20d": [
+            -0.015503875968992387,
+            -0.08484848484848484
+          ],
+          "decline_20d": -0.08484848484848484,
+          "max_bounce_20d": 0.022918773171553886,
+          "sample_60d": 2,
+          "return_60d": 0.07573689370959336,
+          "win_rate_60d": 0.0,
+          "median_return_60d": 0.07573689370959336,
+          "returns_60d": [
+            0.12571621166161107,
+            0.025757575757575646
+          ],
+          "decline_60d": 0.025757575757575646,
+          "max_bounce_60d": 0.14661274014155712
+        },
+        "by_signal": {
+          "daily_bottom": {
+            "label": "底背离后表现",
+            "side": "bottom",
+            "bearish": false,
+            "sample_size": 3,
+            "index_range": [
+              294,
+              788
+            ],
+            "dates": [
+              "2024-09-04",
+              "2024-09-25",
+              "2026-09-18"
+            ],
+            "sample_20d": 2,
+            "return_20d": 0.24759737607628396,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.24759737607628396,
+            "returns_20d": [
+              0.1985335589396504,
+              0.2966611932129175
+            ],
+            "max_further_drawdown_20d": -0.03496897913141561,
+            "max_gain_20d": 0.38240270727580383,
+            "sample_60d": 2,
+            "return_60d": 0.36267187895054165,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.36267187895054165,
+            "returns_60d": [
+              0.41116751269035534,
+              0.31417624521072796
+            ],
+            "max_further_drawdown_60d": -0.03496897913141561,
+            "max_gain_60d": 0.46080090242526794
+          },
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 2,
+            "index_range": [
+              573,
+              653
+            ],
+            "dates": [
+              "2025-11-04",
+              "2026-03-06"
+            ],
+            "sample_20d": 2,
+            "return_20d": -0.05017618040873861,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.05017618040873861,
+            "returns_20d": [
+              -0.015503875968992387,
+              -0.08484848484848484
+            ],
+            "decline_20d": -0.08484848484848484,
+            "max_bounce_20d": 0.022918773171553886,
+            "sample_60d": 2,
+            "return_60d": 0.07573689370959336,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.07573689370959336,
+            "returns_60d": [
+              0.12571621166161107,
+              0.025757575757575646
+            ],
+            "decline_60d": 0.025757575757575646,
+            "max_bounce_60d": 0.14661274014155712
+          }
+        }
+      }
+    },
+    {
+      "code": "563300",
+      "name": "中证2000ETF华泰柏瑞",
+      "group": "broad",
+      "bars": 741,
+      "first": "2023-09-14",
+      "last": "2026-10-13",
+      "walk_forward_points": 4,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 309,
+                "date": "2024-12-26",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2024-12-25），连续2日下行确认",
+                "return_20d": -0.031339031339031265
+              },
+              {
+                "index": 309,
+                "date": "2024-12-26",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2024-12-25），连续2日下行确认",
+                "return_60d": 0.026590693257359854
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.031339031339031265,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.031339031339031265,
+            "max_drawdown_20d": -0.09848484848484851,
+            "sample_60d": 1,
+            "avg_return_60d": 0.026590693257359854,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.026590693257359854,
+            "max_drawdown_60d": -0.09848484848484851
+          },
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 326,
+                "date": "2025-01-21",
+                "side": "buy",
+                "detail": "路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": 0.12242899118511263
+              },
+              {
+                "index": 326,
+                "date": "2025-01-21",
+                "side": "buy",
+                "detail": "路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": 0.01762977473065619
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.12242899118511263,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.12242899118511263,
+            "max_drawdown_20d": -0.02997275204359684,
+            "sample_60d": 1,
+            "avg_return_60d": 0.01762977473065619,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.01762977473065619,
+            "max_drawdown_60d": -0.1867469879518071
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 6,
+        "skipped_events": 0,
+        "signals": {
+          "daily_bottom": {
+            "name": "daily_bottom",
+            "label": "底背离",
+            "side": "divergence_bottom",
+            "bearish": false,
+            "total": 3,
+            "sample_size": 3,
+            "events": [
+              {
+                "index": 211,
+                "date": "2024-08-01",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-09→2024-07-25 价格新低（0.7430→0.7350），DIF 抬升（-0.0225→-0.0182）；pivot2 于 2024-08-01 右侧确认，2024-08-01 出现DIF上穿DEA金叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.05408805031446551
+              },
+              {
+                "index": 236,
+                "date": "2024-09-05",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-25→2024-08-29 价格新低（0.7350→0.7300），DIF 抬升（-0.0182→-0.0092）；pivot2 于 2024-09-05 右侧确认，2024-09-05 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.19401041666666674
+              },
+              {
+                "index": 248,
+                "date": "2024-09-25",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-08-29→2024-09-18 价格新低（0.7300→0.7200），DIF 抬升（-0.0092→-0.0074）；pivot2 于 2024-09-25 右侧确认，2024-09-25 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.285166240409207
+              },
+              {
+                "index": 211,
+                "date": "2024-08-01",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-09→2024-07-25 价格新低（0.7430→0.7350），DIF 抬升（-0.0225→-0.0182）；pivot2 于 2024-08-01 右侧确认，2024-08-01 出现DIF上穿DEA金叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.26792452830188673
+              },
+              {
+                "index": 236,
+                "date": "2024-09-05",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-25→2024-08-29 价格新低（0.7350→0.7300），DIF 抬升（-0.0182→-0.0092）；pivot2 于 2024-09-05 右侧确认，2024-09-05 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.44661458333333326
+              },
+              {
+                "index": 248,
+                "date": "2024-09-25",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-08-29→2024-09-18 价格新低（0.7300→0.7200），DIF 抬升（-0.0092→-0.0074）；pivot2 于 2024-09-25 右侧确认，2024-09-25 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.32480818414322243
+              }
+            ],
+            "sample_20d": 3,
+            "avg_return_20d": 0.14169620225380275,
+            "win_rate_20d": 0.6666666666666666,
+            "median_return_20d": 0.19401041666666674,
+            "max_drawdown_20d": -0.1456123432979749,
+            "sample_60d": 3,
+            "avg_return_60d": 0.34644909859281414,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.32480818414322243,
+            "max_drawdown_60d": -0.1456123432979749
+          },
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 3,
+            "sample_size": 3,
+            "events": [
+              {
+                "index": 302,
+                "date": "2024-12-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-11-11→2024-12-10 价格新高（1.1070→1.1570），DIF 走低（0.0558→0.0311）；pivot2 于 2024-12-17 右侧确认，2024-12-17 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.06976744186046513
+              },
+              {
+                "index": 367,
+                "date": "2025-03-27",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-02-27→2025-03-20 价格新高（1.1480→1.1680），DIF 走低（0.0286→0.0213）；pivot2 于 2025-03-27 右侧确认，2025-03-27 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.062162162162162304
+              },
+              {
+                "index": 594,
+                "date": "2026-03-06",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-01-26→2026-02-27 价格新高（1.5430→1.5680），DIF 走低（0.0448→0.0265）；pivot2 于 2026-03-06 右侧确认，2026-03-06 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.08409986859395535
+              },
+              {
+                "index": 302,
+                "date": "2024-12-17",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-11-11→2024-12-10 价格新高（1.1070→1.1570），DIF 走低（0.0558→0.0311）；pivot2 于 2024-12-17 右侧确认，2024-12-17 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.0753488372093023
+              },
+              {
+                "index": 367,
+                "date": "2025-03-27",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-02-27→2025-03-20 价格新高（1.1480→1.1680），DIF 走低（0.0286→0.0213）；pivot2 于 2025-03-27 右侧确认，2025-03-27 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.02072072072072073
+              },
+              {
+                "index": 594,
+                "date": "2026-03-06",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-01-26→2026-02-27 价格新高（1.5430→1.5680），DIF 走低（0.0448→0.0265）；pivot2 于 2026-03-06 右侧确认，2026-03-06 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.024967148488830526
+              }
+            ],
+            "sample_20d": 3,
+            "avg_return_20d": -0.0720098242055276,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.06976744186046513,
+            "max_drawdown_20d": -0.1486486486486488,
+            "sample_60d": 3,
+            "avg_return_60d": 0.04034556880628452,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.024967148488830526,
+            "max_drawdown_60d": -0.1486486486486488
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 3,
+          "index_range": [
+            211,
+            248
+          ],
+          "dates": [
+            "2024-08-01",
+            "2024-09-05",
+            "2024-09-25"
+          ],
+          "sample_20d": 3,
+          "return_20d": 0.14169620225380275,
+          "win_rate_20d": 0.6666666666666666,
+          "median_return_20d": 0.19401041666666674,
+          "returns_20d": [
+            -0.05408805031446551,
+            0.19401041666666674,
+            0.285166240409207
+          ],
+          "max_further_drawdown_20d": -0.07169811320754726,
+          "max_gain_20d": 0.3502604166666665,
+          "sample_60d": 3,
+          "return_60d": 0.34644909859281414,
+          "win_rate_60d": 1.0,
+          "median_return_60d": 0.32480818414322243,
+          "returns_60d": [
+            0.26792452830188673,
+            0.44661458333333326,
+            0.32480818414322243
+          ],
+          "max_further_drawdown_60d": -0.08176100628930827,
+          "max_gain_60d": 0.4731457800511507
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 3,
+          "index_range": [
+            302,
+            594
+          ],
+          "dates": [
+            "2024-12-17",
+            "2025-03-27",
+            "2026-03-06"
+          ],
+          "sample_20d": 3,
+          "return_20d": -0.0720098242055276,
+          "win_rate_20d": 1.0,
+          "median_return_20d": -0.06976744186046513,
+          "returns_20d": [
+            -0.06976744186046513,
+            -0.062162162162162304,
+            -0.08409986859395535
+          ],
+          "decline_20d": -0.08409986859395535,
+          "max_bounce_20d": 0.023255813953488413,
+          "sample_60d": 3,
+          "return_60d": 0.04034556880628452,
+          "win_rate_60d": 0.0,
+          "median_return_60d": 0.024967148488830526,
+          "returns_60d": [
+            0.0753488372093023,
+            0.02072072072072073,
+            0.024967148488830526
+          ],
+          "decline_60d": 0.02072072072072073,
+          "max_bounce_60d": 0.09329829172141912
+        },
+        "by_signal": {
+          "daily_bottom": {
+            "label": "底背离后表现",
+            "side": "bottom",
+            "bearish": false,
+            "sample_size": 3,
+            "index_range": [
+              211,
+              248
+            ],
+            "dates": [
+              "2024-08-01",
+              "2024-09-05",
+              "2024-09-25"
+            ],
+            "sample_20d": 3,
+            "return_20d": 0.14169620225380275,
+            "win_rate_20d": 0.6666666666666666,
+            "median_return_20d": 0.19401041666666674,
+            "returns_20d": [
+              -0.05408805031446551,
+              0.19401041666666674,
+              0.285166240409207
+            ],
+            "max_further_drawdown_20d": -0.07169811320754726,
+            "max_gain_20d": 0.3502604166666665,
+            "sample_60d": 3,
+            "return_60d": 0.34644909859281414,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.32480818414322243,
+            "returns_60d": [
+              0.26792452830188673,
+              0.44661458333333326,
+              0.32480818414322243
+            ],
+            "max_further_drawdown_60d": -0.08176100628930827,
+            "max_gain_60d": 0.4731457800511507
+          },
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 3,
+            "index_range": [
+              302,
+              594
+            ],
+            "dates": [
+              "2024-12-17",
+              "2025-03-27",
+              "2026-03-06"
+            ],
+            "sample_20d": 3,
+            "return_20d": -0.0720098242055276,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.06976744186046513,
+            "returns_20d": [
+              -0.06976744186046513,
+              -0.062162162162162304,
+              -0.08409986859395535
+            ],
+            "decline_20d": -0.08409986859395535,
+            "max_bounce_20d": 0.023255813953488413,
+            "sample_60d": 3,
+            "return_60d": 0.04034556880628452,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.024967148488830526,
+            "returns_60d": [
+              0.0753488372093023,
+              0.02072072072072073,
+              0.024967148488830526
+            ],
+            "decline_60d": 0.02072072072072073,
+            "max_bounce_60d": 0.09329829172141912
+          }
+        }
+      }
+    },
+    {
+      "code": "159915",
+      "name": "创业板ETF易方达",
+      "group": "broad",
+      "bars": 800,
+      "first": "2023-06-21",
+      "last": "2026-10-13",
+      "walk_forward_points": 5,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 331,
+                "date": "2024-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-04），连续2日下行确认",
+                "return_20d": -0.022676745220097883
+              },
+              {
+                "index": 331,
+                "date": "2024-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-04），连续2日下行确认",
+                "return_60d": -0.07514450867052025
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.022676745220097883,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.022676745220097883,
+            "max_drawdown_20d": -0.1108768971332208,
+            "sample_60d": 1,
+            "avg_return_60d": -0.07514450867052025,
+            "win_rate_60d": 1.0,
+            "median_return_60d": -0.07514450867052025,
+            "max_drawdown_60d": -0.18296795952782463
+          },
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 342,
+                "date": "2024-11-20",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": -0.029239766081871288
+              },
+              {
+                "index": 342,
+                "date": "2024-11-20",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": 0.007197480881691476
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.029239766081871288,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.029239766081871288,
+            "max_drawdown_20d": -0.05128205128205121,
+            "sample_60d": 1,
+            "avg_return_60d": 0.007197480881691476,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.007197480881691476,
+            "max_drawdown_60d": -0.13790035587188632
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 4,
+        "skipped_events": 0,
+        "signals": {
+          "daily_bottom": {
+            "name": "daily_bottom",
+            "label": "底背离",
+            "side": "divergence_bottom",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 295,
+                "date": "2024-09-05",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-09→2024-08-29 价格新低（1.5840→1.4840），DIF 抬升（-0.0424→-0.0333）；pivot2 于 2024-09-05 右侧确认，2024-09-05 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.37760416666666674
+              },
+              {
+                "index": 295,
+                "date": "2024-09-05",
+                "side": "divergence_bottom",
+                "detail": "daily 底背离：2024-07-09→2024-08-29 价格新低（1.5840→1.4840），DIF 抬升（-0.0424→-0.0333）；pivot2 于 2024-09-05 右侧确认，2024-09-05 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.4361979166666665
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.37760416666666674,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.37760416666666674,
+            "max_drawdown_20d": -0.23076923076923073,
+            "sample_60d": 1,
+            "avg_return_60d": 0.4361979166666665,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.4361979166666665,
+            "max_drawdown_60d": -0.2550410754294249
+          },
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 3,
+            "sample_size": 3,
+            "events": [
+              {
+                "index": 575,
+                "date": "2025-11-06",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-10-09→2025-10-30 价格新高（3.2970→3.3080），DIF 走低（0.1386→0.0712）；pivot2 于 2025-11-06 右侧确认，2025-11-06 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.04686035613870665
+              },
+              {
+                "index": 725,
+                "date": "2026-06-23",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-05-14→2026-06-03 价格新高（4.1040→4.2300），DIF 走低（0.1479→0.1139）；pivot2 于 2026-06-10 右侧确认，2026-06-23 出现MACD柱由缩转向触发",
+                "return_20d": -0.11900237529691204
+              },
+              {
+                "index": 732,
+                "date": "2026-07-02",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-06-03→2026-06-25 价格新高（4.2300→4.3950），DIF 走低（0.1139→0.1137）；pivot2 于 2026-07-02 右侧确认，2026-07-02 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.1897918731417244
+              },
+              {
+                "index": 575,
+                "date": "2025-11-06",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-10-09→2025-10-30 价格新高（3.2970→3.3080），DIF 走低（0.1386→0.0712）；pivot2 于 2025-11-06 右侧确认，2025-11-06 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.015932521087160145
+              },
+              {
+                "index": 725,
+                "date": "2026-06-23",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-05-14→2026-06-03 价格新高（4.1040→4.2300），DIF 走低（0.1479→0.1139）；pivot2 于 2026-06-10 右侧确认，2026-06-23 出现MACD柱由缩转向触发",
+                "return_60d": -0.22375296912114018
+              },
+              {
+                "index": 732,
+                "date": "2026-07-02",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-06-03→2026-06-25 价格新高（4.2300→4.3950），DIF 走低（0.1139→0.1137）；pivot2 于 2026-07-02 右侧确认，2026-07-02 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": -0.17938553022794845
+              }
+            ],
+            "sample_20d": 3,
+            "avg_return_20d": -0.11855153485911436,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.11900237529691204,
+            "max_drawdown_20d": -0.21205915813424336,
+            "sample_60d": 3,
+            "avg_return_60d": -0.12906865942064283,
+            "win_rate_60d": 0.6666666666666666,
+            "median_return_60d": -0.17938553022794845,
+            "max_drawdown_60d": -0.2564277588168372
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 1,
+          "index_range": [
+            295,
+            295
+          ],
+          "dates": [
+            "2024-09-05"
+          ],
+          "sample_20d": 1,
+          "return_20d": 0.37760416666666674,
+          "win_rate_20d": 1.0,
+          "median_return_20d": 0.37760416666666674,
+          "returns_20d": [
+            0.37760416666666674
+          ],
+          "max_further_drawdown_20d": -0.02278645833333337,
+          "max_gain_20d": 0.7434895833333333,
+          "sample_60d": 1,
+          "return_60d": 0.4361979166666665,
+          "win_rate_60d": 1.0,
+          "median_return_60d": 0.4361979166666665,
+          "returns_60d": [
+            0.4361979166666665
+          ],
+          "max_further_drawdown_60d": -0.02278645833333337,
+          "max_gain_60d": 0.7434895833333333
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 3,
+          "index_range": [
+            575,
+            732
+          ],
+          "dates": [
+            "2025-11-06",
+            "2026-06-23",
+            "2026-07-02"
+          ],
+          "sample_20d": 3,
+          "return_20d": -0.11855153485911436,
+          "win_rate_20d": 1.0,
+          "median_return_20d": -0.11900237529691204,
+          "returns_20d": [
+            -0.04686035613870665,
+            -0.11900237529691204,
+            -0.1897918731417244
+          ],
+          "decline_20d": -0.1897918731417244,
+          "max_bounce_20d": 0.04394299287410908,
+          "sample_60d": 3,
+          "return_60d": -0.12906865942064283,
+          "win_rate_60d": 0.6666666666666666,
+          "median_return_60d": -0.17938553022794845,
+          "returns_60d": [
+            0.015932521087160145,
+            -0.22375296912114018,
+            -0.17938553022794845
+          ],
+          "decline_60d": -0.22375296912114018,
+          "max_bounce_60d": 0.053108403623867595
+        },
+        "by_signal": {
+          "daily_bottom": {
+            "label": "底背离后表现",
+            "side": "bottom",
+            "bearish": false,
+            "sample_size": 1,
+            "index_range": [
+              295,
+              295
+            ],
+            "dates": [
+              "2024-09-05"
+            ],
+            "sample_20d": 1,
+            "return_20d": 0.37760416666666674,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.37760416666666674,
+            "returns_20d": [
+              0.37760416666666674
+            ],
+            "max_further_drawdown_20d": -0.02278645833333337,
+            "max_gain_20d": 0.7434895833333333,
+            "sample_60d": 1,
+            "return_60d": 0.4361979166666665,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.4361979166666665,
+            "returns_60d": [
+              0.4361979166666665
+            ],
+            "max_further_drawdown_60d": -0.02278645833333337,
+            "max_gain_60d": 0.7434895833333333
+          },
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 3,
+            "index_range": [
+              575,
+              732
+            ],
+            "dates": [
+              "2025-11-06",
+              "2026-06-23",
+              "2026-07-02"
+            ],
+            "sample_20d": 3,
+            "return_20d": -0.11855153485911436,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.11900237529691204,
+            "returns_20d": [
+              -0.04686035613870665,
+              -0.11900237529691204,
+              -0.1897918731417244
+            ],
+            "decline_20d": -0.1897918731417244,
+            "max_bounce_20d": 0.04394299287410908,
+            "sample_60d": 3,
+            "return_60d": -0.12906865942064283,
+            "win_rate_60d": 0.6666666666666666,
+            "median_return_60d": -0.17938553022794845,
+            "returns_60d": [
+              0.015932521087160145,
+              -0.22375296912114018,
+              -0.17938553022794845
+            ],
+            "decline_60d": -0.22375296912114018,
+            "max_bounce_60d": 0.053108403623867595
+          }
+        }
+      }
+    },
+    {
+      "code": "588000",
+      "name": "科创50ETF华夏",
+      "group": "broad",
+      "bars": 800,
+      "first": "2023-06-21",
+      "last": "2026-10-13",
+      "walk_forward_points": 5,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 332,
+                "date": "2024-11-06",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-05），连续2日下行确认",
+                "return_20d": -0.002849002849002691
+              },
+              {
+                "index": 332,
+                "date": "2024-11-06",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；MA20由此前上行转为下行（拐头日 2024-11-05），连续2日下行确认",
+                "return_60d": 0.021842355175688555
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.002849002849002691,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.002849002849002691,
+            "max_drawdown_20d": -0.11327433628318573,
+            "sample_60d": 1,
+            "avg_return_60d": 0.021842355175688555,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.021842355175688555,
+            "max_drawdown_60d": -0.12477876106194674
+          },
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 342,
+                "date": "2024-11-20",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": -0.020853080568720372
+              },
+              {
+                "index": 342,
+                "date": "2024-11-20",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": 0.09668246445497641
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.020853080568720372,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.020853080568720372,
+            "max_drawdown_20d": -0.05827067669172947,
+            "sample_60d": 1,
+            "avg_return_60d": 0.09668246445497641,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.09668246445497641,
+            "max_drawdown_60d": -0.08510638297872342
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 1,
+        "skipped_events": 0,
+        "signals": {
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 341,
+                "date": "2024-11-19",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-10-21→2024-11-12 价格新高（1.1180→1.1360），DIF 走低（0.0762→0.0564）；pivot2 于 2024-11-19 右侧确认，2024-11-19 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.03136882129277585
+              },
+              {
+                "index": 341,
+                "date": "2024-11-19",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-10-21→2024-11-12 价格新高（1.1180→1.1360），DIF 走低（0.0762→0.0564）；pivot2 于 2024-11-19 右侧确认，2024-11-19 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.03707224334600756
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.03136882129277585,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.03136882129277585,
+            "max_drawdown_20d": -0.05827067669172936,
+            "sample_60d": 1,
+            "avg_return_60d": 0.03707224334600756,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.03707224334600756,
+            "max_drawdown_60d": -0.0851063829787233
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 0,
+          "index_range": null,
+          "dates": [],
+          "sample_20d": 0,
+          "return_20d": null,
+          "win_rate_20d": null,
+          "median_return_20d": null,
+          "returns_20d": [],
+          "max_further_drawdown_20d": null,
+          "max_gain_20d": null,
+          "sample_60d": 0,
+          "return_60d": null,
+          "win_rate_60d": null,
+          "median_return_60d": null,
+          "returns_60d": [],
+          "max_further_drawdown_60d": null,
+          "max_gain_60d": null
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 1,
+          "index_range": [
+            341,
+            341
+          ],
+          "dates": [
+            "2024-11-19"
+          ],
+          "sample_20d": 1,
+          "return_20d": -0.03136882129277585,
+          "win_rate_20d": 1.0,
+          "median_return_20d": -0.03136882129277585,
+          "returns_20d": [
+            -0.03136882129277585
+          ],
+          "decline_20d": -0.03136882129277585,
+          "max_bounce_20d": 0.015209125475285079,
+          "sample_60d": 1,
+          "return_60d": 0.03707224334600756,
+          "win_rate_60d": 0.0,
+          "median_return_60d": 0.03707224334600756,
+          "returns_60d": [
+            0.03707224334600756
+          ],
+          "decline_60d": 0.03707224334600756,
+          "max_bounce_60d": 0.04467680608365021
+        },
+        "by_signal": {
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 1,
+            "index_range": [
+              341,
+              341
+            ],
+            "dates": [
+              "2024-11-19"
+            ],
+            "sample_20d": 1,
+            "return_20d": -0.03136882129277585,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.03136882129277585,
+            "returns_20d": [
+              -0.03136882129277585
+            ],
+            "decline_20d": -0.03136882129277585,
+            "max_bounce_20d": 0.015209125475285079,
+            "sample_60d": 1,
+            "return_60d": 0.03707224334600756,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.03707224334600756,
+            "returns_60d": [
+              0.03707224334600756
+            ],
+            "decline_60d": 0.03707224334600756,
+            "max_bounce_60d": 0.04467680608365021
+          }
+        }
+      }
+    },
+    {
+      "code": "159595",
+      "name": "中证A50ETF大成",
+      "group": "broad",
+      "bars": 622,
+      "first": "2024-03-18",
+      "last": "2026-10-13",
+      "walk_forward_points": 5,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 307,
+                "date": "2025-06-25",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": 0.048275862068965614
+              },
+              {
+                "index": 307,
+                "date": "2025-06-25",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": 0.14051724137931032
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.048275862068965614,
+            "win_rate_20d": 1.0,
+            "median_return_20d": 0.048275862068965614,
+            "max_drawdown_20d": -0.010344827586206917,
+            "sample_60d": 1,
+            "avg_return_60d": 0.14051724137931032,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.14051724137931032,
+            "max_drawdown_60d": -0.031020408163265234
+          },
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 396,
+                "date": "2025-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2025-11-04），连续2日下行确认",
+                "return_20d": -0.008314436885865417
+              },
+              {
+                "index": 396,
+                "date": "2025-11-05",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；连续3日收盘低于MA20，且MA20连续2日下行；MA20由此前上行转为下行（拐头日 2025-11-04），连续2日下行确认",
+                "return_60d": 0.016628873771730834
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.008314436885865417,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.008314436885865417,
+            "max_drawdown_20d": -0.04926470588235299,
+            "sample_60d": 1,
+            "avg_return_60d": 0.016628873771730834,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.016628873771730834,
+            "max_drawdown_60d": -0.04926470588235299
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 1,
+        "skipped_events": 0,
+        "signals": {
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 181,
+                "date": "2024-12-13",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-10-23→2024-11-08 价格新高（1.1780→1.2380），DIF 走低（0.0455→0.0324）；pivot2 于 2024-11-15 右侧确认，2024-12-13 出现MACD柱由缩转向触发",
+                "return_20d": -0.04393673110720542
+              },
+              {
+                "index": 181,
+                "date": "2024-12-13",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2024-10-23→2024-11-08 价格新高（1.1780→1.2380），DIF 走低（0.0455→0.0324）；pivot2 于 2024-11-15 右侧确认，2024-12-13 出现MACD柱由缩转向触发",
+                "return_60d": 0.03514938488576447
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.04393673110720542,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.04393673110720542,
+            "max_drawdown_20d": -0.06206896551724117,
+            "sample_60d": 1,
+            "avg_return_60d": 0.03514938488576447,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.03514938488576447,
+            "max_drawdown_60d": -0.06206896551724117
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 0,
+          "index_range": null,
+          "dates": [],
+          "sample_20d": 0,
+          "return_20d": null,
+          "win_rate_20d": null,
+          "median_return_20d": null,
+          "returns_20d": [],
+          "max_further_drawdown_20d": null,
+          "max_gain_20d": null,
+          "sample_60d": 0,
+          "return_60d": null,
+          "win_rate_60d": null,
+          "median_return_60d": null,
+          "returns_60d": [],
+          "max_further_drawdown_60d": null,
+          "max_gain_60d": null
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 1,
+          "index_range": [
+            181,
+            181
+          ],
+          "dates": [
+            "2024-12-13"
+          ],
+          "sample_20d": 1,
+          "return_20d": -0.04393673110720542,
+          "win_rate_20d": 1.0,
+          "median_return_20d": -0.04393673110720542,
+          "returns_20d": [
+            -0.04393673110720542
+          ],
+          "decline_20d": -0.04393673110720542,
+          "max_bounce_20d": 0.019332161687170446,
+          "sample_60d": 1,
+          "return_60d": 0.03514938488576447,
+          "win_rate_60d": 0.0,
+          "median_return_60d": 0.03514938488576447,
+          "returns_60d": [
+            0.03514938488576447
+          ],
+          "decline_60d": 0.03514938488576447,
+          "max_bounce_60d": 0.03514938488576447
+        },
+        "by_signal": {
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 1,
+            "index_range": [
+              181,
+              181
+            ],
+            "dates": [
+              "2024-12-13"
+            ],
+            "sample_20d": 1,
+            "return_20d": -0.04393673110720542,
+            "win_rate_20d": 1.0,
+            "median_return_20d": -0.04393673110720542,
+            "returns_20d": [
+              -0.04393673110720542
+            ],
+            "decline_20d": -0.04393673110720542,
+            "max_bounce_20d": 0.019332161687170446,
+            "sample_60d": 1,
+            "return_60d": 0.03514938488576447,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.03514938488576447,
+            "returns_60d": [
+              0.03514938488576447
+            ],
+            "decline_60d": 0.03514938488576447,
+            "max_bounce_60d": 0.03514938488576447
+          }
+        }
+      }
+    },
+    {
+      "code": "563360",
+      "name": "A500ETF华泰柏瑞",
+      "group": "broad",
+      "bars": 484,
+      "first": "2024-10-15",
+      "last": "2026-10-13",
+      "walk_forward_points": 5,
+      "trend_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 2,
+        "skipped_events": 0,
+        "signals": {
+          "good_sell": {
+            "name": "good_sell",
+            "label": "好的卖点",
+            "side": "sell",
+            "bearish": true,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 320,
+                "date": "2026-02-03",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；MA20由此前上行转为下行（拐头日 2026-02-02），连续2日下行确认",
+                "return_20d": 0.011476664116296886
+              },
+              {
+                "index": 320,
+                "date": "2026-02-03",
+                "side": "sell",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；MA20由此前上行转为下行（拐头日 2026-02-02），连续2日下行确认",
+                "return_60d": 0.06809487375669465
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": 0.011476664116296886,
+            "win_rate_20d": 0.0,
+            "median_return_20d": 0.011476664116296886,
+            "max_drawdown_20d": -0.03293413173652693,
+            "sample_60d": 1,
+            "avg_return_60d": 0.06809487375669465,
+            "win_rate_60d": 0.0,
+            "median_return_60d": 0.06809487375669465,
+            "max_drawdown_60d": -0.08308383233532934
+          },
+          "good_buy": {
+            "name": "good_buy",
+            "label": "好的买点",
+            "side": "buy",
+            "bearish": false,
+            "total": 1,
+            "sample_size": 1,
+            "events": [
+              {
+                "index": 325,
+                "date": "2026-02-10",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_20d": -0.0174374526156178
+              },
+              {
+                "index": 325,
+                "date": "2026-02-10",
+                "side": "buy",
+                "detail": "收盘在年线上方，且年线20日斜率达标、近期未走弱；多头排列：收盘 > MA20 > MA250 且牛市成立；路径A：站上MA20后回踩，收盘贴线且MA20向上",
+                "return_60d": 0.037907505686126
+              }
+            ],
+            "sample_20d": 1,
+            "avg_return_20d": -0.0174374526156178,
+            "win_rate_20d": 0.0,
+            "median_return_20d": -0.0174374526156178,
+            "max_drawdown_20d": -0.0359281437125748,
+            "sample_60d": 1,
+            "avg_return_60d": 0.037907505686126,
+            "win_rate_60d": 1.0,
+            "median_return_60d": 0.037907505686126,
+            "max_drawdown_60d": -0.08308383233532934
+          }
+        }
+      },
+      "divergence_stats": {
+        "horizons": [
+          20,
+          60
+        ],
+        "total_events": 3,
+        "skipped_events": 0,
+        "signals": {
+          "daily_top": {
+            "name": "daily_top",
+            "label": "顶背离",
+            "side": "divergence_top",
+            "bearish": true,
+            "total": 3,
+            "sample_size": 3,
+            "events": [
+              {
+                "index": 244,
+                "date": "2025-10-16",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-09-02→2025-10-09 价格新高（1.2110→1.2750），DIF 走低（0.0336→0.0263）；pivot2 于 2025-10-16 右侧确认，2025-10-16 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": 0.02437043054427268
+              },
+              {
+                "index": 339,
+                "date": "2026-03-10",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-01-29→2026-03-03 价格新高（1.3400→1.3410），DIF 走低（0.0186→0.0073）；pivot2 于 2026-03-10 右侧确认，2026-03-10 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.026615969581748944
+              },
+              {
+                "index": 413,
+                "date": "2026-06-29",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-05-27→2026-06-22 价格新高（1.4030→1.4330），DIF 走低（0.0163→0.0099）；pivot2 于 2026-06-29 右侧确认，2026-06-29 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_20d": -0.0665236051502146
+              },
+              {
+                "index": 244,
+                "date": "2025-10-16",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2025-09-02→2025-10-09 价格新高（1.2110→1.2750），DIF 走低（0.0336→0.0263）；pivot2 于 2025-10-16 右侧确认，2025-10-16 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": 0.08042242079610062
+              },
+              {
+                "index": 339,
+                "date": "2026-03-10",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-01-29→2026-03-03 价格新高（1.3400→1.3410），DIF 走低（0.0186→0.0073）；pivot2 于 2026-03-10 右侧确认，2026-03-10 出现DIF下穿DEA死叉（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": -0.001520912547528508
+              },
+              {
+                "index": 413,
+                "date": "2026-06-29",
+                "side": "divergence_top",
+                "detail": "daily 顶背离：2026-05-27→2026-06-22 价格新高（1.4030→1.4330），DIF 走低（0.0163→0.0099）；pivot2 于 2026-06-29 右侧确认，2026-06-29 出现MACD柱由缩转向（确认日）触发（触发信号早于右侧确认，按确认日取信号日期）",
+                "return_60d": -0.0901287553648068
+              }
+            ],
+            "sample_20d": 3,
+            "avg_return_20d": -0.022923048062563622,
+            "win_rate_20d": 0.6666666666666666,
+            "median_return_20d": -0.026615969581748944,
+            "max_drawdown_20d": -0.11400422237860675,
+            "sample_60d": 3,
+            "avg_return_60d": -0.0037424157054115614,
+            "win_rate_60d": 0.6666666666666666,
+            "median_return_60d": -0.001520912547528508,
+            "max_drawdown_60d": -0.1280788177339901
+          }
+        }
+      },
+      "divergence_followthrough": {
+        "horizons": [
+          20,
+          60
+        ],
+        "bottom": {
+          "label": "底背离后表现",
+          "side": "bottom",
+          "bearish": false,
+          "sample_size": 0,
+          "index_range": null,
+          "dates": [],
+          "sample_20d": 0,
+          "return_20d": null,
+          "win_rate_20d": null,
+          "median_return_20d": null,
+          "returns_20d": [],
+          "max_further_drawdown_20d": null,
+          "max_gain_20d": null,
+          "sample_60d": 0,
+          "return_60d": null,
+          "win_rate_60d": null,
+          "median_return_60d": null,
+          "returns_60d": [],
+          "max_further_drawdown_60d": null,
+          "max_gain_60d": null
+        },
+        "top": {
+          "label": "顶背离后表现",
+          "side": "top",
+          "bearish": true,
+          "sample_size": 3,
+          "index_range": [
+            244,
+            413
+          ],
+          "dates": [
+            "2025-10-16",
+            "2026-03-10",
+            "2026-06-29"
+          ],
+          "sample_20d": 3,
+          "return_20d": -0.022923048062563622,
+          "win_rate_20d": 0.6666666666666666,
+          "median_return_20d": -0.026615969581748944,
+          "returns_20d": [
+            0.02437043054427268,
+            -0.026615969581748944,
+            -0.0665236051502146
+          ],
+          "decline_20d": -0.0665236051502146,
+          "max_bounce_20d": 0.0324939073923638,
+          "sample_60d": 3,
+          "return_60d": -0.0037424157054115614,
+          "win_rate_60d": 0.6666666666666666,
+          "median_return_60d": -0.001520912547528508,
+          "returns_60d": [
+            0.08042242079610062,
+            -0.001520912547528508,
+            -0.0901287553648068
+          ],
+          "decline_60d": -0.0901287553648068,
+          "max_bounce_60d": 0.08042242079610062
+        },
+        "by_signal": {
+          "daily_top": {
+            "label": "顶背离后表现",
+            "side": "top",
+            "bearish": true,
+            "sample_size": 3,
+            "index_range": [
+              244,
+              413
+            ],
+            "dates": [
+              "2025-10-16",
+              "2026-03-10",
+              "2026-06-29"
+            ],
+            "sample_20d": 3,
+            "return_20d": -0.022923048062563622,
+            "win_rate_20d": 0.6666666666666666,
+            "median_return_20d": -0.026615969581748944,
+            "returns_20d": [
+              0.02437043054427268,
+              -0.026615969581748944,
+              -0.0665236051502146
+            ],
+            "decline_20d": -0.0665236051502146,
+            "max_bounce_20d": 0.0324939073923638,
+            "sample_60d": 3,
+            "return_60d": -0.0037424157054115614,
+            "win_rate_60d": 0.6666666666666666,
+            "median_return_60d": -0.001520912547528508,
+            "returns_60d": [
+              0.08042242079610062,
+              -0.001520912547528508,
+              -0.0901287553648068
+            ],
+            "decline_60d": -0.0901287553648068,
+            "max_bounce_60d": 0.08042242079610062
+          }
+        }
+      }
+    }
+  ],
+  "trend_aggregate": {
+    "good_buy": {
+      "name": "good_buy",
+      "side": "buy",
+      "events": 18,
+      "sample_20d": 18,
+      "avg_return_20d": -0.002344734556469256,
+      "median_return_20d": -0.012572681683062359,
+      "win_rate_20d": 0.2777777777777778,
+      "max_drawdown_20d": -0.09284096847239154,
+      "sample_60d": 18,
+      "avg_return_60d": 0.033250723939196335,
+      "median_return_60d": 0.016479057370553662,
+      "win_rate_60d": 0.7222222222222222,
+      "max_drawdown_60d": -0.1282051282051282
+    },
+    "good_sell": {
+      "name": "good_sell",
+      "side": "sell",
+      "events": 18,
+      "sample_20d": 18,
+      "avg_return_20d": 0.005853810976814866,
+      "median_return_20d": 9.462304544272104e-05,
+      "win_rate_20d": 0.5,
+      "max_drawdown_20d": -0.09591642924976251,
+      "sample_60d": 18,
+      "avg_return_60d": 0.025287677710471683,
+      "median_return_60d": 0.024216524216524205,
+      "win_rate_60d": 0.3333333333333333,
+      "max_drawdown_60d": -0.1382836816362829
+    }
+  },
+  "divergence_aggregate": {
+    "daily_bottom": {
+      "name": "daily_bottom",
+      "side": "divergence_bottom",
+      "events": 20,
+      "sample_20d": 19,
+      "avg_return_20d": 0.11695243743774275,
+      "median_return_20d": 0.0638766519823788,
+      "win_rate_20d": 0.7368421052631579,
+      "max_drawdown_20d": -0.13466482104014232,
+      "sample_60d": 19,
+      "avg_return_60d": 0.20273950424286494,
+      "median_return_60d": 0.24657534246575352,
+      "win_rate_60d": 0.8947368421052632,
+      "max_drawdown_60d": -0.180146331817283
+    },
+    "daily_top": {
+      "name": "daily_top",
+      "side": "divergence_top",
+      "events": 43,
+      "sample_20d": 41,
+      "avg_return_20d": -0.019459785003347118,
+      "median_return_20d": -0.01687454145267786,
+      "win_rate_20d": 0.6341463414634146,
+      "max_drawdown_20d": -0.1897918731417244,
+      "sample_60d": 41,
+      "avg_return_60d": 0.012091246867820937,
+      "median_return_60d": 0.02072072072072073,
+      "win_rate_60d": 0.3170731707317073,
+      "max_drawdown_60d": -0.22375296912114018
+    }
+  },
+  "skipped": []
+}

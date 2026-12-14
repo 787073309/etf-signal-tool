@@ -1,0 +1,67 @@
+{==================================================================}
+{  MACD 日线/周线 顶底背离（带右侧确认，防过早信号）               }
+{  对应 etf_tool/signals/macd_divergence.py                        }
+{  核心：pivot 必须左右各 5 根确认；信号在确认之后才出现            }
+{  适用：副图（指标）                                              }
+{==================================================================}
+
+{--- MACD 基础 ---}
+DIF:=EMA(C,12)-EMA(C,26);
+DEA:=EMA(DIF,9);
+MACD:=2*(DIF-DEA);
+
+{--- 摆动点确认：i 位置确认 i-5 处是否为极值 ---}
+N:=5;
+{高点：REF(H,5) 大于左右各5根}
+IS_H:=REF(H,N)>HHV(REF(H,1),N-1) AND REF(H,N)>HHV(REF(H,N+1),N);
+{低点：REF(L,5) 小于左右各5根}
+IS_L:=REF(L,N)<LLV(REF(L,1),N-1) AND REF(L,N)<LLV(REF(L,N+1),N);
+
+{--- 记录最近的确认高/低点价格与DIF ---}
+{用 BARSLAST 定位最近一次确认的极值}
+LAST_H_BARS:=BARSLAST(IS_H);
+LAST_L_BARS:=BARSLAST(IS_L);
+PREV_H_BARS:=REF(BARSLAST(IS_H),LAST_H_BARS+1)+LAST_H_BARS+1;
+PREV_L_BARS:=REF(BARSLAST(IS_L),LAST_L_BARS+1)+LAST_L_BARS+1;
+
+{--- 相邻同类 pivot 间距约束：10~120 根 ---}
+H_GAP_OK:=LAST_H_BARS-PREV_H_BARS>=10 AND LAST_H_BARS-PREV_H_BARS<=120;
+L_GAP_OK:=LAST_L_BARS-PREV_L_BARS>=10 AND LAST_L_BARS-PREV_L_BARS<=120;
+
+{--- 底背离：后低点价格更低，但 DIF 更高 ---}
+LOW2:=REF(L,LAST_L_BARS);
+LOW1:=REF(L,PREV_L_BARS);
+DIF2:=REF(DIF,LAST_L_BARS);
+DIF1:=REF(DIF,PREV_L_BARS);
+DIV_BOTTOM_RAW:=L_GAP_OK AND LOW2<LOW1 AND DIF2>DIF1 AND DIF2<0;
+
+{--- 顶背离：后高点价格更高，但 DIF 更低 ---}
+HIGH2:=REF(H,LAST_H_BARS);
+HIGH1:=REF(H,PREV_H_BARS);
+DIFH2:=REF(DIF,LAST_H_BARS);
+DIFH1:=REF(DIF,PREV_H_BARS);
+DIV_TOP_RAW:=H_GAP_OK AND HIGH2>HIGH1 AND DIFH2<DIFH1 AND DIFH2>0;
+
+{--- 触发确认：底背离要金叉/柱体转向，顶背离要死叉/柱体转向 ---}
+GOLDEN:=CROSS(DIF,DEA);
+DEATH:=CROSS(DEA,DIF);
+HIST_TURN_UP:=MACD<0 AND MACD>REF(MACD,1);
+HIST_TURN_DN:=MACD>0 AND MACD<REF(MACD,1);
+
+{背离出现后 20 根内出现触发 -> 确认}
+DIV_BOTTOM:=DIV_BOTTOM_RAW AND (GOLDEN OR HIST_TURN_UP);
+DIV_TOP:=DIV_TOP_RAW AND (DEATH OR HIST_TURN_DN);
+
+{--- 有效期：确认后 20 根内仍显示 ---}
+BOTTOM_VALID:=COUNT(DIV_BOTTOM,20)>=1;
+TOP_VALID:=COUNT(DIV_TOP,20)>=1;
+
+{==================================================================}
+{  绘制                                                             }
+{==================================================================}
+DRAWTEXT(DIV_BOTTOM, DIF*1.2, '底背离'), COLORRED;
+DRAWTEXT(DIV_TOP, DIF*1.2, '顶背离'), COLORGREEN;
+
+DIF_L:DIF, COLORWHITE;
+DEA_L:DEA, COLORYELLOW;
+MACD_L:MACD, COLORSTICK;

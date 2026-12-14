@@ -1,0 +1,39 @@
+# ---- 缓存 / 运行产物 ----
+data/
+__pycache__/
+*.pyc
+.tmp/
+
+# ---- 本机调试与恢复（不入仓库） ----
+_probe/
+_acl_recovery/
+_tools/
+_tmp_test/
+
+# ---- 密钥与个人配置（真实 config 不上传，用 config.example.json） ----
+naiyuanwai_daily/config.json
+naiyuanwai_daily/*.log
+naiyuanwai_daily/state_push.json
+naiyuanwai_daily/task_run.log
+timing_alert/state_timing.json
+timing_alert/timing.log
+
+# ---- 版权内容（个人存档，不公开分发） ----
+大树兄微信公众号文章/
+upload/
+
+# ---- 无关的个人产物 ----
+video/
+snapshot/
+
+# ---- 历史 / 系统文件 ----
+*.log
+test_run_final.txt
+新建文本文档-对话框输入的内容了 是的，-.txt
+yunxing运行程序-app&&&对于上班族来说，不怎么看盘的，那哪几个etf持有体验是比较好的，请推荐，并详细客观具体的分析之，谢谢，.txt
+
+# ---- 环境与密钥 ----
+.env*
+
+# ---- 会话工具本地指标 ----
+.rune/
